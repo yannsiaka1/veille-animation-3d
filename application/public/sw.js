@@ -1,5 +1,5 @@
 // Reçoit les alertes, même quand l'application est fermée.
-const HORS_LIGNE = "hors-ligne-1";
+const HORS_LIGNE = "hors-ligne-2";
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();

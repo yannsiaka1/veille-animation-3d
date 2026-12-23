@@ -1,5 +1,9 @@
-/* Les cinq palettes de la maquette validée. Cobalt est celle de départ. */
-:root, [data-palette="cobalt"] { --bande: #2340c8; --sur-bande: #ffffff; --doux: #d9e0ff; --rail: #5f78e8; --cle: #ffd43b; --sur-cle: #161b36; --passee: #b7c6ff; --choisie: #172c95; --fond: #ffffff; --encre: #161b36; --sourd: #4a5175; --trait: #d8dcee; --teinte: #e6eaff; --principal: #2340c8; --sur-principal: #ffffff; --champ: #7a82a8; color-scheme: light; }
+/* Les palettes validées. Sauge est celle de départ. */
+:root, [data-palette="sauge"] { --bande: #d6e4da; --sur-bande: #20382d; --doux: #43594d; --rail: #a3bcab; --cle: #a8542a; --sur-cle: #ffffff; --passee: #64877a; --choisie: #eff6f1; --fond: #fbfdfb; --encre: #20382d; --sourd: #51655a; --trait: #dae4dd; --teinte: #e6f0e9; --principal: #3c6b54; --sur-principal: #ffffff; --champ: #76897e; color-scheme: light; }
+[data-palette="brume"] { --bande: #dce4f0; --sur-bande: #26324a; --doux: #4a5873; --rail: #a9b8d0; --cle: #b4532f; --sur-cle: #ffffff; --passee: #6b80a4; --choisie: #f3f6fb; --fond: #fbfcfe; --encre: #26324a; --sourd: #56627a; --trait: #dde3ec; --teinte: #e9eef6; --principal: #44618f; --sur-principal: #ffffff; --champ: #7986a0; color-scheme: light; }
+[data-palette="peche"] { --bande: #fbdccd; --sur-bande: #4a2a20; --doux: #6d483b; --rail: #dfae98; --cle: #a63d4f; --sur-cle: #ffffff; --passee: #a8705c; --choisie: #fff2eb; --fond: #fffcfa; --encre: #43281f; --sourd: #735549; --trait: #f0dfd7; --teinte: #fdece3; --principal: #a1492f; --sur-principal: #ffffff; --champ: #97786c; color-scheme: light; }
+[data-palette="lilas"] { --bande: #e5dcf2; --sur-bande: #352a4d; --doux: #58496f; --rail: #bdadd6; --cle: #a8446f; --sur-cle: #ffffff; --passee: #8570ab; --choisie: #f6f2fb; --fond: #fdfcfe; --encre: #352a4d; --sourd: #655a7a; --trait: #e6dff0; --teinte: #f0eaf8; --principal: #6b5199; --sur-principal: #ffffff; --champ: #8a7da2; color-scheme: light; }
+[data-palette="veilleuse"] { --bande: #2c3040; --sur-bande: #f3eee6; --doux: #c5c4cc; --rail: #565c73; --cle: #f2c08d; --sur-cle: #2e1e0e; --passee: #8f98b8; --choisie: #1f222e; --fond: #20232e; --encre: #f0ece5; --sourd: #b4b5c0; --trait: #3a3e4e; --teinte: #323749; --principal: #f2c08d; --sur-principal: #2e1e0e; --champ: #7d839a; color-scheme: dark; }
 [data-palette="logiciel"] { --bande: #3a3c42; --sur-bande: #ffffff; --doux: #d8dadf; --rail: #6f727b; --cle: #ff8a1f; --sur-cle: #221300; --passee: #c3c6ce; --choisie: #24262a; --fond: #ffffff; --encre: #1f2024; --sourd: #55585f; --trait: #dadbdf; --teinte: #ffebda; --principal: #b34700; --sur-principal: #ffffff; --champ: #7c7f87; color-scheme: light; }
 [data-palette="rose"] { --bande: #f9bdd0; --sur-bande: #4a0e2b; --doux: #6b2745; --rail: #db8faa; --cle: #c4123f; --sur-cle: #ffffff; --passee: #a3456b; --choisie: #fde3eb; --fond: #ffffff; --encre: #3a0c22; --sourd: #70475a; --trait: #f0d3dd; --teinte: #fde9f0; --principal: #c4123f; --sur-principal: #ffffff; --champ: #9e7486; color-scheme: light; }
 [data-palette="nuit"] { --bande: #2c2350; --sur-bande: #f4f0ff; --doux: #cdc3ec; --rail: #5c4f92; --cle: #ff9e80; --sur-cle: #2a0f06; --passee: #a99bdc; --choisie: #1b1436; --fond: #161226; --encre: #f1edff; --sourd: #b6add3; --trait: #372f57; --teinte: #2f2653; --principal: #ff9e80; --sur-principal: #2a0f06; --champ: #7e72ae; color-scheme: dark; }
@@ -22,7 +26,7 @@ svg { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; s
 .principal, .secondaire { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 8px 20px; border-radius: 14px; background: var(--principal); color: var(--sur-principal); font-size: 17px; font-weight: 600; text-align: center; text-decoration: none; }
 .secondaire { background: none; color: var(--encre); border: 1.5px solid var(--encre); }
 
-.appli { min-height: 100dvh; padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+.appli { min-height: 100dvh; overflow-x: clip; padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
 .onglets { position: fixed; inset: auto 0 0; z-index: 5; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 6px 6px calc(10px + env(safe-area-inset-bottom)); background: var(--fond); border-top: 1px solid var(--trait); }
 .marque { display: none; }
 .onglets button { min-height: 54px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: 14px; font-size: 14px; font-weight: 500; color: var(--sourd); }
@@ -77,7 +81,7 @@ svg { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; s
 .ligne strong { font-size: 17px; line-height: 1.25; font-weight: 600; overflow-wrap: anywhere; }
 .ligne span { font-size: 15px; color: var(--sourd); }
 .ligne small { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 14px; color: var(--sourd); }
-.ligne mark { padding: 1px 8px; border-radius: 4px; background: var(--cle); color: var(--sur-cle); font-weight: 600; }
+.ligne mark { padding: 1px 8px; border-radius: 6px; background: var(--cle); color: var(--sur-cle); font-weight: 600; }
 .invite, .vide { display: grid; gap: 14px; margin-bottom: 16px; padding: 16px; border-radius: 14px; background: var(--teinte); }
 .invite strong, .vide strong { display: block; font-size: 18px; line-height: 1.25; margin-bottom: 4px; }
 .vide { margin-top: 22px; }
@@ -107,7 +111,7 @@ legend { padding: 0 0 4px; }
 .studio div { flex: 1; min-width: 0; }
 .studio div > span { display: block; font-size: 14px; color: var(--sourd); }
 .studio :is(a, strong) { display: inline-block; padding: 6px 0 2px; font-size: 17px; font-weight: 600; color: inherit; }
-.etat { flex: none; padding: 3px 10px; border-radius: 4px; box-shadow: inset 0 0 0 1px var(--trait); font-size: 14px; font-weight: 600; color: var(--sourd); }
+.etat { flex: none; padding: 3px 10px; border-radius: 6px; box-shadow: inset 0 0 0 1px var(--trait); font-size: 14px; font-weight: 600; color: var(--sourd); }
 .etat.oui { background: var(--teinte); color: var(--encre); box-shadow: none; }
 .carte { display: flex; gap: 14px; align-items: center; margin: 14px 0; padding: 16px 18px; border-radius: 14px; background: var(--teinte); transition: background-color .3s, color .3s; }
 .carte.active { background: var(--bande); color: var(--sur-bande); }
@@ -123,7 +127,7 @@ legend { padding: 0 0 4px; }
 .choix input { flex: none; width: 24px; height: 24px; accent-color: var(--principal); }
 .couleurs { margin: 26px 0 0; }
 .couleurs legend { font-size: 18px; }
-.filtre .pastille { display: grid; place-content: center; width: 28px; height: 28px; margin-left: -6px; border-radius: 8px; background: var(--bande); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .35); }
+.filtre .pastille { display: grid; place-content: center; width: 28px; height: 28px; margin-left: -6px; border-radius: 8px; background: var(--bande); box-shadow: inset 0 0 0 1px var(--rail); }
 .pastille::before { content: ""; width: 11px; height: 11px; border-radius: 2px; background: var(--cle); transform: rotate(45deg); }
 
 /* Présentation : quatre scènes en fondu, jouées à la première ouverture. Le nom et les points ne bougent pas. */
@@ -173,8 +177,8 @@ legend { padding: 0 0 4px; }
 .socle { left: 0; top: 242px; width: 240px; height: 9px; border-radius: 0 0 9px 9px; background: var(--sur-bande); }
 .mobile { left: 256px; top: 112px; width: 80px; height: 142px; border-radius: 16px; }
 .bulle { padding: 9px; border-radius: 9px; background: var(--cle); color: var(--sur-cle); font-size: 13px; line-height: 1.2; font-weight: 600; animation: tombe .55s var(--d) cubic-bezier(.3, 1.2, .5, 1) backwards; }
-.region { inset-inline: 0; display: grid; grid-template-columns: 176px minmax(0, 1fr); gap: 14px; align-items: center; }
-.region b { justify-self: start; padding: 9px 13px; border: 1.5px solid var(--rail); border-radius: 12px; font-size: 15px; font-weight: 600; animation: parait .3s var(--d) backwards; }
+.region { inset-inline: 0; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 14px; align-items: center; }
+.region b { justify-self: start; white-space: nowrap; padding: 9px 13px; border: 1.5px solid var(--rail); border-radius: 12px; font-size: 15px; font-weight: 600; animation: parait .3s var(--d) backwards; }
 .region > span { position: relative; height: 44px; }
 .region > span::before { content: ""; position: absolute; inset: 21px 0 auto; height: 3px; background: var(--rail); }
 .region > span > span { top: 22px; }

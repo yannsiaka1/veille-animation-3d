@@ -1,11 +1,15 @@
-/** Les couleurs elles-mêmes sont dans app/globals.css. « bande » colore aussi la barre du téléphone. */
+/** Les couleurs elles-mêmes sont dans app/globals.css. « bande » colore aussi la barre du téléphone ; « sombre » : écrite en clair. */
 export const PALETTES = [
-  { id: "cobalt", nom: "Cobalt", bande: "#2340c8" },
-  { id: "logiciel", nom: "Logiciel 3D", bande: "#3a3c42" },
+  { id: "sauge", nom: "Sauge", bande: "#d6e4da" },
+  { id: "brume", nom: "Brume", bande: "#dce4f0" },
+  { id: "peche", nom: "Pêche", bande: "#fbdccd" },
+  { id: "lilas", nom: "Lilas", bande: "#e5dcf2" },
+  { id: "veilleuse", nom: "Veilleuse", bande: "#2c3040", sombre: true },
+  { id: "logiciel", nom: "Logiciel 3D", bande: "#3a3c42", sombre: true },
   { id: "rose", nom: "Rose cellulo", bande: "#f9bdd0" },
-  { id: "nuit", nom: "Nuit", bande: "#2c2350" },
-  { id: "petrole", nom: "Pétrole", bande: "#0e4a53" },
-] as const;
+  { id: "nuit", nom: "Nuit", bande: "#2c2350", sombre: true },
+  { id: "petrole", nom: "Pétrole", bande: "#0e4a53", sombre: true },
+] as const satisfies { id: string; nom: string; bande: string; sombre?: true }[];
 export type Palette = (typeof PALETTES)[number]["id"];
 export const trouverPalette = (id: string | undefined) => PALETTES.find((p) => p.id === id) ?? PALETTES[0];
 
