@@ -1,0 +1,2634 @@
+{
+ "keywords_include": "animat(or|eur|rice|ion)",
+ "keywords_exclude": "\\b2d\\b|motion (design|graphic)|storyboard|coordinat|producer|production manager|compositing|\\bfx\\b|effects|teacher|enseignant|comptab|accountant|finance|payroll|paie|recruit|recrut|human resources|ressources humaines|\\bhr\\b|administrat|assistant|technicien\\.ne|legal|juridique|marketing|it support|sales|vente",
+ "studios": [
+  {
+   "name": "Mikros Animation",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.mikrosanimation.com/en/people-and-culture/careers/",
+   "enabled": false,
+   "news": true,
+   "note": "Même tableau que Rodeo FX : déjà couvert",
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Rodeofx",
+    "titre": "mikros"
+   }
+  },
+  {
+   "name": "L’Atelier Animation",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://latelieranimation.com/career/",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Reel FX",
+   "sectors": [
+    "animation",
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://jobs.reelfx.com/",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Blue Spirit",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true,
+   "note": "Recrutement par courriel : Candidatures à job@spirit-prod.com (information de recrutement publiée par le studio)."
+  },
+  {
+   "name": "Artifex Animation Studios",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Sphere Animation",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://sphere-media.com/carrieres/",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "E.D. Films",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Digital Dimension",
+   "sectors": [
+    "animation",
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://digitaldimension.com/careers",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Cinesite",
+   "sectors": [
+    "animation",
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://cinesite.com/carrieres/?lang=fr",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Framestore",
+   "sectors": [
+    "animation",
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "recruitee",
+   "url": "",
+   "careers": "https://www.framestore.com/fr/carrieres",
+   "enabled": true,
+   "news": true,
+   "id": "framestore"
+  },
+  {
+   "name": "Squeeze Studio Animation",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "recruitee",
+   "url": "",
+   "careers": "https://squeezestudio.recruitee.com/",
+   "enabled": true,
+   "news": true,
+   "id": "squeezestudio"
+  },
+  {
+   "name": "Productions Toondraw",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Big Jack’s Factory",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Flight School Studio",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Fly Studio",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "La Petite Boîte de Prod",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "MOBULA DESIGN",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Normal Studio",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Peak Media",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "UGO Média",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "2_SQUARE FILMS",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Eltoro Studio",
+   "sectors": [
+    "animation",
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Les Productions OOMF",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Mathematic Studios",
+   "sectors": [
+    "animation",
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://mathematic.tv/contact/careers/",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Du Coup Animation",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Awastoki",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Blue Bug Entertainment",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Coop Touski Animation",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Digipoint",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Dragon Box",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Frima Studio",
+   "sectors": [
+    "animation",
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "https://frimastudio.com/carrieres/",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Happy Camper Media",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Kub Studio",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Lanterne digitale",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Productions 10e Ave",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Studio Élément",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Studio Nord Est",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Vues d’en haut",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Groupe PVP",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montérégie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Rayon FX",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Montérégie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Bureau Estrien de l’Audiovisuel et du Multimédia",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Estrie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Image-ICC",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Estrie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "CDRIN",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Bas-Saint-Laurent",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Nadagam Films",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Abitibi-Témiscamingue",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Rodeo FX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "smartrecruiters",
+   "url": "",
+   "careers": "https://careers.smartrecruiters.com/Rodeofx",
+   "enabled": true,
+   "news": true,
+   "id": "Rodeofx",
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Rodeofx",
+    "sauf": "mikros"
+   }
+  },
+  {
+   "name": "DNEG",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.dneg.com/join-us/open-positions",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "BUF",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://buf.com/jobs/",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Alchemy 24",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.alchemy24.com/en/jobs",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "FOLKS VFX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://careers.folksvfx.com/?locale=fr_CA",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Barnstorm VFX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true,
+   "source": {
+    "type": "bamboohr",
+    "id": "barnstormvfx"
+   }
+  },
+  {
+   "name": "beloFX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Hybride Ubisoft",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://hybride.com/fr/",
+   "enabled": false,
+   "news": true,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Ubisoft2",
+    "titre": "hybride"
+   }
+  },
+  {
+   "name": "Outpost VFX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.outpost-vfx.com/careers/",
+   "enabled": false,
+   "news": true,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "OutpostVFX"
+   }
+  },
+  {
+   "name": "Raynault VFX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.raynault.com/careers",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "SHED",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Mikros Image Canada",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.mikrosanimation.com/en/people-and-culture/careers/",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Game On",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Ubisoft Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "custom",
+   "url": "",
+   "careers": "https://www.ubisoft.com/fr-fr/company/careers/search",
+   "enabled": false,
+   "news": true,
+   "note": "Site maison (JavaScript) : adaptateur à ajouter",
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Ubisoft2",
+    "ville": "montr",
+    "sauf": "hybride"
+   }
+  },
+  {
+   "name": "Behaviour Interactive",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "lever",
+   "url": "",
+   "careers": "https://jobs.lever.co/bhvr",
+   "enabled": true,
+   "news": true,
+   "id": "bhvr"
+  },
+  {
+   "name": "Eidos Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "dayforce",
+   "url": "",
+   "careers": "https://www.eidosmontreal.com/fr/carrieres/",
+   "enabled": false,
+   "news": true,
+   "note": "Portail Dayforce (JavaScript) : adaptateur à ajouter"
+  },
+  {
+   "name": "Electronic Arts Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.ea.com/careers",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Motive Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.ea.com/fr-ca/ea-studios/motive/careers",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Bethesda Game Studios Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "WB Games Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://warnerbrosgames.com/careers",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Gameloft Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.fr.gameloft.com/jobs",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Gearbox Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://2k.com/studios/gearbox/careers/",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Cloud Chamber",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Compulsion Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "bamboohr",
+   "url": "",
+   "careers": "https://compulsiongames.com/",
+   "enabled": true,
+   "news": true,
+   "id": "compulsiongames"
+  },
+  {
+   "name": "Invoke Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "NetEase Games Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Ludia",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "bamboohr",
+   "url": "",
+   "careers": "https://www.ludia.com/open-positions",
+   "enabled": true,
+   "news": true,
+   "id": "ludia"
+  },
+  {
+   "name": "Keywords Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.keywordsstudios.com/en/careers/",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Red Barrels",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://redbarrelsgames.com/fr/carrieres/",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Thunder Lotus Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://thunderlotusgames.com/fr/carrieres/",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Rogue Factor",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Panache Digital Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://panachedigitalgames.com/carrieres/",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Kitfox Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Tribute Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Double Stallion Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Spearhead Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Clever Endeavour Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Clever Plays",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "ManaVoid Entertainment",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Astrolabe Interactive",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Outerminds",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Norsfell",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Illogika",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Artifact 5",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Cardboard Utopia",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Breaking Walls",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Chasing Rats Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Paper Cult",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "KO-OP Mode",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Pamplemousse Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Ratloop Games Canada",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Sauropod Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Sleeping Beast Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Trébuchet",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Triple Scale Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Flying Carpets Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Gaia Dream Creation",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "3Mind Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Affordance Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Akedo Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Altar Creative",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Arcadia Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Asgaard Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Barnaque",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Bebop Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Binogure Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Canari Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Exequor Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Hexmind Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Homemade Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Shishi Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Urubu Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Vagabond Interactive",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Warp Dome Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Wrecko Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Studio Squido",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Mooncube Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Lowbirth Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "WoodRunner Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Two Tiny Dice",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Unreliable Narrators Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Wild Blueberry Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "PlayTogether Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Ubisoft Québec",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.ubisoft.com/fr-fr/company/careers/search",
+   "enabled": false,
+   "news": true,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Ubisoft2",
+    "ville": "^qu[ée]bec",
+    "sauf": "hybride"
+   }
+  },
+  {
+   "name": "Beenox",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "https://careers.beenox.com/ca/fr",
+   "enabled": false,
+   "news": true
+  },
+  {
+   "name": "Gearbox Studio Québec",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Sabotage Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "https://sabotagestudio.com/fr/emplois/",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Yellow Brick Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "https://yellowbrickgames.ca/fr/emplois/",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Nine Dots Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.ninedotsstudio.com/fr/careers",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "BKOM Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "https://jobs.bkom.com/jobs/carrieres",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Sarbakan",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Larian Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "https://quebec.larian.com/fr/careers",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Polymorph Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Chainsawesome Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Bishop Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Berzerk Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Cradle Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Dragon Slumber",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Fika Productions",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Parabole",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Roofdog Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Sad Square Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Sweet Bandits Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Artisan Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Beyond Fun Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Cathar Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Hatchery Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Nesting Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Lucid Dreams Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Estrie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "GolemLabs",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Estrie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Eidos Sherbrooke",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Estrie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Ubisoft Sherbrooke",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Estrie",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.ubisoft.com/fr-fr/company/careers/search",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Ubisoft2",
+    "ville": "sherbrooke",
+    "sauf": "hybride"
+   }
+  },
+  {
+   "name": "Ubisoft Saguenay",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Saguenay–Lac-Saint-Jean",
+   "type": "html",
+   "url": "",
+   "careers": "https://www.ubisoft.com/fr-fr/company/careers/search",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Ubisoft2",
+    "ville": "saguenay|chicoutimi",
+    "sauf": "hybride"
+   }
+  },
+  {
+   "name": "Totema Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Saguenay–Lac-Saint-Jean",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Tobafeu Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Saguenay–Lac-Saint-Jean",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Triple Boris",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montérégie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Autoexec Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montérégie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Blue Lizard Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montérégie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Carcajou Divertissement Numérique",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montérégie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Keymagination Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montérégie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Maitop Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montérégie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Phaneron Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montérégie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Q-bit Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montérégie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Vertex Zero Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montérégie",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Fougarou",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Laval",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Vorge Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Laurentides",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "Route 28",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Lanaudière",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false
+  },
+  {
+   "name": "MPC",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "Technicolor",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "MELS Studios",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "Silent Partners Studio",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "Take Off Studios",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "4U2C",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "nGenious Studio",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "Les Productions Donald Charest",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "",
+   "enabled": false,
+   "news": false,
+   "note": "Statut de l'entreprise à vérifier (historique)"
+  },
+  {
+   "name": "Sony Pictures Imageworks",
+   "sectors": [
+    "animation",
+    "vfx"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://job-boards.greenhouse.io/sonypicturesimageworks",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "sonypicturesimageworks"
+   }
+  },
+  {
+   "name": "Ubisoft Toronto",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Ontario",
+   "type": "html",
+   "url": "",
+   "careers": "https://careers.smartrecruiters.com/Ubisoft2",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Ubisoft2",
+    "ville": "toronto",
+    "sauf": "hybride"
+   }
+  },
+  {
+   "name": "Ubisoft Winnipeg",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Prairies",
+   "type": "html",
+   "url": "",
+   "careers": "https://careers.smartrecruiters.com/Ubisoft2",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Ubisoft2",
+    "ville": "winnipeg",
+    "sauf": "hybride"
+   }
+  },
+  {
+   "name": "Ubisoft Halifax",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Atlantique",
+   "type": "html",
+   "url": "",
+   "careers": "https://careers.smartrecruiters.com/Ubisoft2",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Ubisoft2",
+    "ville": "halifax",
+    "sauf": "hybride"
+   }
+  },
+  {
+   "name": "Icon Creative Studio",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Colombie-Britannique",
+   "type": "html",
+   "url": "",
+   "careers": "https://iconcreative.bamboohr.com/careers",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "bamboohr",
+    "id": "iconcreative"
+   }
+  },
+  {
+   "name": "Atomic Cartoons",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Colombie-Britannique",
+   "type": "html",
+   "url": "",
+   "careers": "https://job-boards.greenhouse.io/atomiccartoons",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "atomiccartoons"
+   }
+  },
+  {
+   "name": "WildBrain",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Colombie-Britannique",
+   "type": "html",
+   "url": "",
+   "careers": "https://careers.smartrecruiters.com/wildbrain",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "wildbrain"
+   }
+  },
+  {
+   "name": "Guru Studio",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Ontario",
+   "type": "html",
+   "url": "",
+   "careers": "https://gurustudio.bamboohr.com/careers",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "bamboohr",
+    "id": "gurustudio"
+   }
+  },
+  {
+   "name": "Jam Filled",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Ontario",
+   "type": "html",
+   "url": "",
+   "careers": "https://job-boards.greenhouse.io/jamfilled",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "jamfilled"
+   }
+  },
+  {
+   "name": "Image Engine",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Colombie-Britannique",
+   "type": "html",
+   "url": "",
+   "careers": "https://imageengine.bamboohr.com/careers",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "bamboohr",
+    "id": "imageengine"
+   }
+  },
+  {
+   "name": "FuseFX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Colombie-Britannique",
+   "type": "html",
+   "url": "",
+   "careers": "https://careers.smartrecruiters.com/fusefx",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "fusefx"
+   }
+  },
+  {
+   "name": "Kabam",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "type": "html",
+   "url": "",
+   "careers": "https://jobs.lever.co/kabam",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "lever",
+    "id": "kabam"
+   }
+  },
+  {
+   "name": "Blackbird Interactive",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "type": "html",
+   "url": "",
+   "careers": "https://jobs.lever.co/blackbirdinteractive",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "lever",
+    "id": "blackbirdinteractive"
+   }
+  },
+  {
+   "name": "Relic Entertainment",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "type": "html",
+   "url": "",
+   "careers": "https://relicentertainment.bamboohr.com/careers",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "bamboohr",
+    "id": "relicentertainment"
+   }
+  },
+  {
+   "name": "SkyBox Labs",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "type": "html",
+   "url": "",
+   "careers": "https://jobs.lever.co/skyboxlabs",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "lever",
+    "id": "skyboxlabs"
+   }
+  },
+  {
+   "name": "IUGO",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "type": "html",
+   "url": "",
+   "careers": "https://iugo.bamboohr.com/careers",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "bamboohr",
+    "id": "iugo"
+   }
+  },
+  {
+   "name": "Digital Extremes",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Ontario",
+   "type": "html",
+   "url": "",
+   "careers": "https://job-boards.greenhouse.io/digitalextremes",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "digitalextremes"
+   }
+  },
+  {
+   "name": "Rockstar Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Ontario",
+   "type": "html",
+   "url": "",
+   "careers": "https://job-boards.greenhouse.io/rockstargames",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "rockstargames"
+   }
+  },
+  {
+   "name": "2K",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Canada",
+   "type": "html",
+   "url": "",
+   "careers": "https://job-boards.greenhouse.io/2k",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "2k"
+   }
+  },
+  {
+   "name": "PlayStation Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Canada",
+   "type": "html",
+   "url": "",
+   "careers": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "sonyinteractiveentertainmentglobal"
+   }
+  },
+  {
+   "name": "Scopely",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Canada",
+   "type": "html",
+   "url": "",
+   "careers": "https://job-boards.greenhouse.io/scopely",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "scopely"
+   }
+  },
+  {
+   "name": "Epic Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Canada",
+   "type": "html",
+   "url": "",
+   "careers": "https://job-boards.greenhouse.io/epicgames",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "epicgames"
+   }
+  },
+  {
+   "name": "Haven",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://job-boards.greenhouse.io/haven",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "haven"
+   }
+  },
+  {
+   "name": "People Can Fly",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://careers.smartrecruiters.com/peoplecanfly",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "peoplecanfly"
+   }
+  },
+  {
+   "name": "Dontnod",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "type": "html",
+   "url": "",
+   "careers": "https://careers.smartrecruiters.com/dontnod",
+   "enabled": false,
+   "news": false,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "dontnod"
+   }
+  }
+ ],
+ "locations_include": "montr|qu[ée]bec|\\bqc\\b|saguenay|sherbrooke|laval|canada|remote|télétravail"
+}
