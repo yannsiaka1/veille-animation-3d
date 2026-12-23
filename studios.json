@@ -30,7 +30,11 @@
    "url": "",
    "careers": "https://latelieranimation.com/career/",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "jazzhr",
+    "id": "latelieranimation"
+   }
   },
   {
    "name": "Reel FX",
@@ -80,7 +84,11 @@
    "url": "",
    "careers": "https://sphere-media.com/carrieres/",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "zoho",
+    "id": "sphere-media.zohorecruit.com"
+   }
   },
   {
    "name": "E.D. Films",
@@ -118,7 +126,11 @@
    "url": "",
    "careers": "https://cinesite.com/carrieres/?lang=fr",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "cinesite",
+    "id": "https://cinesite.com/job-vacancies/"
+   }
   },
   {
    "name": "Framestore",
@@ -388,7 +400,11 @@
    "url": "",
    "careers": "https://frimastudio.com/carrieres/",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "frimastudio"
+   }
   },
   {
    "name": "Happy Camper Media",
@@ -574,7 +590,12 @@
    "url": "",
    "careers": "https://www.dneg.com/join-us/open-positions",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "jobvite",
+    "id": "double-negative-visual-effects",
+    "titre": "animat(or|eur|rice)|animation(?! *\\))"
+   }
   },
   {
    "name": "BUF",
@@ -610,7 +631,11 @@
    "url": "",
    "careers": "https://careers.folksvfx.com/?locale=fr_CA",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "PitchBlackCreative"
+   }
   },
   {
    "name": "Barnstorm VFX",
@@ -683,7 +708,12 @@
    "url": "",
    "careers": "https://www.raynault.com/careers",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "page",
+    "id": "https://www.raynault.com/careers",
+    "lieu": "Québec, QC"
+   }
   },
   {
    "name": "SHED",
@@ -693,9 +723,14 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://shedmtl.com/en/jobs",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "page",
+    "id": "https://shedmtl.com/en/jobs",
+    "lieu": "Montréal, QC"
+   }
   },
   {
    "name": "Mikros Image Canada",
@@ -764,7 +799,13 @@
    "careers": "https://www.eidosmontreal.com/fr/carrieres/",
    "enabled": false,
    "news": true,
-   "note": "Portail Dayforce (JavaScript) : adaptateur à ajouter"
+   "note": "Portail Dayforce (JavaScript) : adaptateur à ajouter",
+   "source": {
+    "type": "page",
+    "id": "https://www.eidosmontreal.com/fr/carrieres/",
+    "lieu": "Montréal, QC",
+    "ville": "montr"
+   }
   },
   {
    "name": "Electronic Arts Montréal",
@@ -776,7 +817,13 @@
    "url": "",
    "careers": "https://www.ea.com/careers",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "ea",
+    "id": "jobs.ea.com",
+    "ville": "montr",
+    "sauf": "motive"
+   }
   },
   {
    "name": "Motive Studio",
@@ -788,7 +835,13 @@
    "url": "",
    "careers": "https://www.ea.com/fr-ca/ea-studios/motive/careers",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "ea",
+    "id": "jobs.ea.com",
+    "ville": "montr",
+    "titre": "motive"
+   }
   },
   {
    "name": "Bethesda Game Studios Montréal",
@@ -798,9 +851,14 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://careers.zenimax.com/us/en",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "phenom",
+    "id": "careers.zenimax.com/us/en/search-results?keywords=animation",
+    "ville": "montr"
+   }
   },
   {
    "name": "WB Games Montréal",
@@ -810,9 +868,14 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "https://warnerbrosgames.com/careers",
+   "careers": "https://wbgamesmontreal.com/careers/",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "page",
+    "id": "https://wbgamesmontreal.com/careers/",
+    "lieu": "Montréal, QC"
+   }
   },
   {
    "name": "Gameloft Montréal",
@@ -824,7 +887,12 @@
    "url": "",
    "careers": "https://www.fr.gameloft.com/jobs",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "teamtailor",
+    "id": "gameloft",
+    "ville": "montr"
+   }
   },
   {
    "name": "Gearbox Montréal",
@@ -836,7 +904,12 @@
    "url": "",
    "careers": "https://2k.com/studios/gearbox/careers/",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "greenhouse",
+    "id": "gearbox",
+    "ville": "montr"
+   }
   },
   {
    "name": "Cloud Chamber",
@@ -846,9 +919,14 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://job-boards.greenhouse.io/2k",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "greenhouse",
+    "id": "2k",
+    "ville": "montr"
+   }
   },
   {
    "name": "Compulsion Games",
@@ -871,9 +949,14 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://invokestudios.com/careers",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "hasbro",
+    "ville": "montr"
+   }
   },
   {
    "name": "NetEase Games Montréal",
@@ -883,9 +966,14 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://job-boards.greenhouse.io/neteasegames",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "neteasegames",
+    "ville": "montr"
+   }
   },
   {
    "name": "Ludia",
@@ -898,7 +986,12 @@
    "careers": "https://www.ludia.com/open-positions",
    "enabled": true,
    "news": true,
-   "id": "ludia"
+   "id": "ludia",
+   "source": {
+    "type": "page",
+    "id": "https://www.ludia.com/open-positions",
+    "lieu": "Montréal, QC"
+   }
   },
   {
    "name": "Keywords Studios",
@@ -910,7 +1003,12 @@
    "url": "",
    "careers": "https://www.keywordsstudios.com/en/careers/",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "keywords",
+    "id": "https://www.keywordsstudios.com/en/careers/browse-careers/",
+    "ville": "montr"
+   }
   },
   {
    "name": "Red Barrels",
@@ -922,7 +1020,12 @@
    "url": "",
    "careers": "https://redbarrelsgames.com/fr/carrieres/",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "page",
+    "id": "https://redbarrelsgames.com/fr/carrieres/liste-demplois/",
+    "lieu": "Montréal, QC"
+   }
   },
   {
    "name": "Thunder Lotus Games",
@@ -934,7 +1037,12 @@
    "url": "",
    "careers": "https://thunderlotusgames.com/fr/carrieres/",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "page",
+    "id": "https://thunderlotusgames.com/fr/emplois/",
+    "lieu": "Montréal, QC"
+   }
   },
   {
    "name": "Rogue Factor",
@@ -1520,9 +1628,13 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://careers.smartrecruiters.com/woodrunnergames",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "smartrecruiters",
+    "id": "woodrunnergames"
+   }
   },
   {
    "name": "Two Tiny Dice",
@@ -1600,7 +1712,12 @@
    "url": "",
    "careers": "https://careers.beenox.com/ca/fr",
    "enabled": false,
-   "news": true
+   "news": true,
+   "source": {
+    "type": "phenom",
+    "id": "careers.activision.com/search-results?keywords=animation",
+    "ville": "^qu[ée]bec"
+   }
   },
   {
    "name": "Gearbox Studio Québec",
@@ -1610,9 +1727,14 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://2k.com/studios/gearbox/careers/",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "greenhouse",
+    "id": "gearbox",
+    "ville": "^qu[ée]bec"
+   }
   },
   {
    "name": "Sabotage Studio",
@@ -1624,7 +1746,12 @@
    "url": "",
    "careers": "https://sabotagestudio.com/fr/emplois/",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "page",
+    "id": "https://sabotagestudio.com/jobs/",
+    "lieu": "Québec, QC"
+   }
   },
   {
    "name": "Yellow Brick Games",
@@ -1636,7 +1763,12 @@
    "url": "",
    "careers": "https://yellowbrickgames.ca/fr/emplois/",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "page",
+    "id": "https://yellowbrickgames.ca/jobs/",
+    "lieu": "Québec, QC"
+   }
   },
   {
    "name": "Nine Dots Studio",
@@ -1660,7 +1792,12 @@
    "url": "",
    "careers": "https://jobs.bkom.com/jobs/carrieres",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "zoho",
+    "id": "jobs.bkom.com",
+    "lieu": "Québec, QC"
+   }
   },
   {
    "name": "Sarbakan",
@@ -1684,7 +1821,12 @@
    "url": "",
    "careers": "https://quebec.larian.com/fr/careers",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "lever",
+    "id": "larian",
+    "ville": "qu[ée]bec"
+   }
   },
   {
    "name": "Polymorph Games",
@@ -1826,9 +1968,14 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://artisanstudios.applytojob.com/apply",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "jazzhr",
+    "id": "artisanstudios",
+    "lieu": "Québec, QC"
+   }
   },
   {
    "name": "Beyond Fun Studio",
@@ -1910,9 +2057,14 @@
    "region": "Estrie",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.eidosmontreal.com/fr/carrieres/",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "page",
+    "id": "https://www.eidosmontreal.com/fr/carrieres/",
+    "ville": "sherbrooke"
+   }
   },
   {
    "name": "Ubisoft Sherbrooke",
@@ -2204,10 +2356,14 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://careers.smartrecruiters.com/ngenious",
    "enabled": false,
    "news": false,
-   "note": "Statut de l'entreprise à vérifier (historique)"
+   "note": "Statut de l'entreprise à vérifier (historique)",
+   "source": {
+    "type": "smartrecruiters",
+    "id": "ngenious"
+   }
   },
   {
    "name": "Les Productions Donald Charest",
@@ -2530,7 +2686,8 @@
    "news": false,
    "source": {
     "type": "greenhouse",
-    "id": "2k"
+    "id": "2k",
+    "ville": "^(?!.*montr)"
    }
   },
   {
@@ -2627,6 +2784,455 @@
    "source": {
     "type": "smartrecruiters",
     "id": "dontnod"
+   }
+  },
+  {
+   "name": "Lucky Hammers",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "careers": "https://careers.smartrecruiters.com/luckyhammers",
+   "source": {
+    "type": "smartrecruiters",
+    "id": "luckyhammers"
+   }
+  },
+  {
+   "name": "Scavengers Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "careers": "https://careers.smartrecruiters.com/scavengersstudio",
+   "source": {
+    "type": "smartrecruiters",
+    "id": "scavengersstudio"
+   }
+  },
+  {
+   "name": "Triotech",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "careers": "https://triotech.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "triotech"
+   }
+  },
+  {
+   "name": "Quantic Dream Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "careers": "https://quanticdream.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "quanticdream"
+   }
+  },
+  {
+   "name": "Cloud Imperium Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "careers": "https://turbulent.breezy.hr/",
+   "source": {
+    "type": "breezy",
+    "id": "turbulent"
+   }
+  },
+  {
+   "name": "Cloud Imperium Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "careers": "https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers",
+   "source": {
+    "type": "workday",
+    "id": "cloudimperiumgames.wd503/CIG_Global_Careers"
+   }
+  },
+  {
+   "name": "Activision Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "careers": "https://careers.activision.com",
+   "source": {
+    "type": "phenom",
+    "id": "careers.activision.com/search-results?keywords=animation",
+    "ville": "montr"
+   }
+  },
+  {
+   "name": "Keywords Studios Québec",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Capitale-Nationale",
+   "careers": "https://www.keywordsstudios.com/en/careers/browse-careers/",
+   "source": {
+    "type": "keywords",
+    "id": "https://www.keywordsstudios.com/en/careers/browse-careers/",
+    "ville": "^qu[ée]bec"
+   }
+  },
+  {
+   "name": "Industrial Light & Magic Vancouver",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://join.disneycareers.com/global/en/industrial-light-magic",
+   "source": {
+    "type": "phenom",
+    "id": "join.disneycareers.com/global/en/industrial-light-magic"
+   }
+  },
+  {
+   "name": "Mainframe Studios",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://www.mainframe.ca/careers/",
+   "source": {
+    "type": "ukg",
+    "id": "6214859/18317277"
+   }
+  },
+  {
+   "name": "Pixomondo",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Canada",
+   "careers": "https://apply.workable.com/pxo",
+   "source": {
+    "type": "workable",
+    "id": "pxo"
+   }
+  },
+  {
+   "name": "Zoic Studios",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://zoicstudios.applytojob.com/apply",
+   "source": {
+    "type": "jazzhr",
+    "id": "zoicstudios"
+   }
+  },
+  {
+   "name": "The Embassy",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://theembassy.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "theembassy",
+    "lieu": "Vancouver, BC"
+   }
+  },
+  {
+   "name": "Kickstart Entertainment",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://apply.workable.com/kickstart-entertainment",
+   "source": {
+    "type": "workable",
+    "id": "kickstart-entertainment"
+   }
+  },
+  {
+   "name": "Electronic Arts Vancouver",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://jobs.ea.com/en_US/careers",
+   "source": {
+    "type": "ea",
+    "id": "jobs.ea.com",
+    "ville": "^(?!.*montr).*vancouver"
+   }
+  },
+  {
+   "name": "Next Level Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://nextlevelgames.applytojob.com/apply",
+   "source": {
+    "type": "jazzhr",
+    "id": "nextlevelgames"
+   }
+  },
+  {
+   "name": "NetEase Games Canada",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Canada",
+   "careers": "https://job-boards.greenhouse.io/neteasegames",
+   "source": {
+    "type": "greenhouse",
+    "id": "neteasegames",
+    "ville": "^(?!.*montr)"
+   }
+  },
+  {
+   "name": "CD PROJEKT RED Vancouver",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://careers.smartrecruiters.com/cdprojektred",
+   "source": {
+    "type": "smartrecruiters",
+    "id": "cdprojektred"
+   }
+  },
+  {
+   "name": "Offworld Industries",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://owi.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "owi"
+   }
+  },
+  {
+   "name": "East Side Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://eastsidegames.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "eastsidegames",
+    "lieu": "Vancouver, BC"
+   }
+  },
+  {
+   "name": "A Thinking Ape",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://job-boards.greenhouse.io/athinkingape",
+   "source": {
+    "type": "greenhouse",
+    "id": "athinkingape"
+   }
+  },
+  {
+   "name": "Klei Entertainment",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://www.klei.com/careers/",
+   "source": {
+    "type": "page",
+    "id": "https://www.klei.com/careers/",
+    "lieu": "Vancouver, BC"
+   }
+  },
+  {
+   "name": "Red Hook Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://www.darkestdungeon.com/careers/",
+   "source": {
+    "type": "page",
+    "id": "https://www.darkestdungeon.com/careers/",
+    "lieu": "Vancouver, BC"
+   }
+  },
+  {
+   "name": "Titmouse Vancouver",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://titmouse.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "titmouse"
+   }
+  },
+  {
+   "name": "Sledgehammer Games Toronto",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Ontario",
+   "careers": "https://careers.activision.com",
+   "source": {
+    "type": "phenom",
+    "id": "careers.activision.com/search-results?keywords=animation",
+    "ville": "toronto"
+   }
+  },
+  {
+   "name": "Mercury Filmworks",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Ontario",
+   "careers": "https://mercuryfilmworks.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "mercuryfilmworks",
+    "lieu": "Ottawa, ON"
+   }
+  },
+  {
+   "name": "Yowza! Animation",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Ontario",
+   "careers": "https://yowzaanimation.com/careers/",
+   "source": {
+    "type": "page",
+    "id": "https://yowzaanimation.com/careers/",
+    "lieu": "Toronto, ON"
+   }
+  },
+  {
+   "name": "Rocket Science VFX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Ontario",
+   "careers": "https://rocketsciencevfx.applytojob.com/apply",
+   "source": {
+    "type": "jazzhr",
+    "id": "rocketsciencevfx",
+    "lieu": "Toronto, ON"
+   }
+  },
+  {
+   "name": "MR. X",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Ontario",
+   "careers": "https://mrxfx.com/careers-mrxfx/",
+   "source": {
+    "type": "page",
+    "id": "https://mrxfx.com/careers-mrxfx/",
+    "lieu": "Toronto, ON"
+   }
+  },
+  {
+   "name": "SideFX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Ontario",
+   "careers": "https://sidefx.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "sidefx"
+   }
+  },
+  {
+   "name": "Big Viking Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Ontario",
+   "careers": "https://apply.workable.com/big-viking-games-3",
+   "source": {
+    "type": "workable",
+    "id": "big-viking-games-3"
+   }
+  },
+  {
+   "name": "Keywords Studios Ontario",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Ontario",
+   "careers": "https://www.keywordsstudios.com/en/careers/browse-careers/",
+   "source": {
+    "type": "keywords",
+    "id": "https://www.keywordsstudios.com/en/careers/browse-careers/",
+    "ville": "ontario|toronto|ottawa"
+   }
+  },
+  {
+   "name": "BioWare",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Prairies",
+   "careers": "https://jobs.ea.com/en_US/careers",
+   "source": {
+    "type": "ea",
+    "id": "jobs.ea.com",
+    "ville": "edmonton"
+   }
+  },
+  {
+   "name": "Beamdog",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Prairies",
+   "careers": "https://beamdog.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "beamdog",
+    "lieu": "Edmonton, AB"
+   }
+  },
+  {
+   "name": "Copernicus Studios",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Atlantique",
+   "careers": "https://copernicusstudios.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "copernicusstudios",
+    "lieu": "Halifax, NS"
+   }
+  },
+  {
+   "name": "HB Studios",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Atlantique",
+   "careers": "https://job-boards.greenhouse.io/hbstudios",
+   "source": {
+    "type": "greenhouse",
+    "id": "hbstudios"
    }
   }
  ],

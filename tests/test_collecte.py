@@ -53,6 +53,79 @@ class Tri(unittest.TestCase):
         r = c.retenir([o(lieu="Montréal, QC / Mumbai, India")], SRC, TOUT, RIEN)
         self.assertEqual((r[0]["lieu"], r[0]["regions"]), ("Montréal, QC", ["QC"]))
 
+    def test_candidatures_ouvertes_et_vieilles_annonces(self):
+        offres = [o("A1", "Animator - Expression of Interest"), o("A2", "Animator", publiee="2019-04-30T00:00:00Z"), o("A3", "Animator", publiee=None)]
+        self.assertEqual([x["cle"][-2:] for x in c.retenir(offres, SRC, TOUT, RIEN)], ["A3"])
+
+    def test_lieu_par_defaut(self):
+        self.assertEqual(c.retenir([o(lieu="")], {**SRC, "lieu": "Halifax, NS"}, TOUT, RIEN)[0]["regions"], ["ATLANTIQUE"])
+        self.assertEqual(c.retenir([o(lieu="Lieu inconnu")], {**SRC, "lieu": "Halifax, NS"}, TOUT, RIEN), [])
+
+
+class Lecteurs(unittest.TestCase):
+    """Chaque lecteur, sur un extrait de ce que renvoie le vrai site."""
+    def lire(self, type_, id_, reponses):
+        def telecharger(url, **_):
+            return next((r for debut, r in reponses.items() if url.startswith(debut)), "")
+        with mock.patch.object(c, "telecharger", telecharger):
+            return [(x["cle"], x["titre"], x["lieu"], x["url"]) for x in c.ADAPTATEURS[type_]({"type": type_, "id": id_})]
+
+    def test_jobvite_cherche_les_villes_dans_la_fiche(self):
+        ligne = '<a href="/dn/job/{0}"><div class="jv-job-list-name"><p>{1}</p></div><div class="jv-job-list-location"><p>{2}</p></div></a>'
+        lu = self.lire("jobvite", "dn", {"https://jobs.jobvite.com/dn/jobs": ligne.format("a1", "Animator", "2 Locations") + ligne.format("b2", "Compositor", "2 Locations") + ligne.format("c3", "Animator", " Mumbai, India "),
+            "https://jobs.jobvite.com/dn/job/a1": '"jobLocation": [ {"address": {"addressCountry": "India"}}, {"address": {"addressLocality": "Montréal", "addressRegion": "Quebec", "addressCountry": "Canada"}} ], "title": "Animator"'})
+        self.assertEqual([x[2] for x in lu], ["Montréal, Quebec, Canada / India", "2 Locations", "Mumbai, India"])
+
+    def test_jazzhr_deux_mises_en_page(self):
+        lu = self.lire("jazzhr", "s", {"https://s.applytojob.com": '<a href="https://s.applytojob.com/apply/Aa1/Animator" class="x">Animator</a></td><td class="resumator-job-location-column">Vancouver, BC, Canada</td>'
+            "<a href=\"https://s.applytojob.com/apply/Bb2/Rigger\"> Rigger </a></h3><ul><li><i class='fa fa-map-marker'></i>Remote</li></ul>"})
+        self.assertEqual([x[0:3] for x in lu], [("jazzhr:s:Aa1", "Animator", "Vancouver, BC, Canada"), ("jazzhr:s:Bb2", "Rigger", "Remote")])
+
+    def test_zoho(self):
+        champ = '[{&#34;id&#34;:&#34;9&#34;,&#34;Posting_Title&#34;:&#34;Animateur&#34;,&#34;City&#34;:&#34;Montréal&#34;,&#34;Country&#34;:&#34;Canada&#34;}]'
+        self.assertEqual(self.lire("zoho", "s.zohorecruit.com", {"https://s.zoho": f'<input type="hidden" value="{champ}" id="jobs">'}),
+                         [("zoho:s.zohorecruit.com:9", "Animateur", "Montréal, Canada", "https://s.zohorecruit.com/jobs/Careers/9")])
+
+    def test_teamtailor(self):
+        lu = self.lire("teamtailor", "s", {"https://s.team": "<item><title>Animator &amp;amp; Rigger</title><pubDate>Tue, 22 Dec 2026 13:51:41 +0100</pubDate><link>https://s.teamtailor.com/jobs/12-animator</link>"
+            "<tt:location><tt:city>Paris</tt:city><tt:country>France</tt:country></tt:location><tt:location><tt:city>Montreal</tt:city><tt:country>Canada</tt:country></tt:location></item>"})
+        self.assertEqual(lu, [("teamtailor:s:12", "Animator & Rigger", "Montreal, Canada / Paris, France", "https://s.teamtailor.com/jobs/12-animator")])
+
+    def test_phenom_lit_toutes_les_pages(self):
+        page = lambda n: '..."eagerLoadRefineSearch":' + c.json.dumps({"totalHits": 11, "data": {"jobs": [{"jobId": f"R{n}", "title": "Animator", "cityStateCountry": "Toronto, Ontario, Canada"}]}}) + ',"x":1}'
+        lu = self.lire("phenom", "e.com/search-results?keywords=a", {"https://e.com/search-results?keywords=a&from=0&": page(0), "https://e.com/search-results?keywords=a&from=10&": page(1)})
+        self.assertEqual([x[0] for x in lu], ["phenom:e.com:R0", "phenom:e.com:R1"])
+        self.assertEqual(lu[0][3], "https://e.com/job/R0")
+
+    def test_ea_lit_toutes_les_pages_et_toutes_les_villes(self):
+        poste = lambda n: f'<a class="link link_result" href="https://jobs.ea.com/JobDetail/x/{n}">Animator</a><span class="list-item-location">Vancouver, Canada</span><span class="list-item-0">Montreal, Canada, Quebec</span></article>'
+        base = "https://jobs.ea.com/en_US/careers/SearchJobs/animator?jobRecordsPerPage=20&jobOffset="
+        lu = self.lire("ea", "jobs.ea.com", {base + "0": "".join(map(poste, range(20))), base + "20": poste(20)})
+        self.assertEqual((len(lu), lu[20][2]), (21, "Vancouver, Canada / Montreal, Canada, Quebec"))
+
+    def test_page_de_studio(self):
+        lu = self.lire("page", "https://e.com/jobs/", {"https://e.com": """<nav><a href="/animation">Lead Animation</a></nav><p>We love animation, and every animator here does too.</p>
+            <a href="/jobs/12/"><span>Senior Animator</span><span>Montréal, QC</span></a><h3>Animateur 3D</h3><h3>Animation Studio</h3><a href="/jobs/13">Programmer</a>"""})
+        self.assertEqual(lu, [("page:e.com:jobs-12", "Senior Animator", "Montréal, QC", "https://e.com/jobs/12/"), ("page:e.com:animateur-3d", "Animateur 3D", "", "https://e.com/jobs/")])
+
+    def test_cinesite_ne_confond_pas_ses_bureaux(self):
+        postes = {"jobs": [{"fullJobTitle": "Animator -- Animateur", "location": "Montreal, QC", "link": "https://cinesitemontreal.bamboohr.com/careers/57"}, {"fullJobTitle": "Animator", "location": "London", "link": "https://cinesitelondon.bamboohr.com/careers/57"}]}
+        lu = self.lire("cinesite", "https://cinesite.com/job-vacancies/", {"https://cinesite.com/job-vacancies/": '<input type="hidden" class="bamboo-endpoint" value="https://cinesite.com/api">', "https://cinesite.com/api": c.json.dumps(postes)})
+        self.assertEqual(lu[0][1], "Animateur"); self.assertNotEqual(lu[0][0], lu[1][0])
+
+
+class Catalogue(unittest.TestCase):
+    def test_studios(self):
+        studios = c.json.loads((Path(c.DOSSIER) / "studios.json").read_text(encoding="utf-8"))["studios"]
+        ids = [c.identifiant(s["name"]) for s in studios]
+        self.assertEqual(len(ids), len(set(ids)))
+        for s in studios:
+            source = c.source_de(s)
+            if source:
+                self.assertIn(source["type"], c.ADAPTATEURS, s["name"])
+                for k in ("ville", "titre", "sauf"):
+                    re.compile(source.get(k, ""))
+
 
 class Divers(unittest.TestCase):
     def test_dates(self):
