@@ -2,16 +2,11 @@ import type { Metadata, Viewport } from "next";
 import { cookies } from "next/headers";
 import { Nunito } from "next/font/google";
 import { TEMOIN_PALETTE, trouverPalette } from "@/lib/palettes";
-import { sessionCourante } from "@/lib/session";
 import "./globals.css";
 
 const police = Nunito({ subsets: ["latin", "latin-ext"] });
 
-// Une panne de la base ne doit pas empêcher la page d'erreur de s'afficher.
-const paletteChoisie = async () => {
-  const session = await sessionCourante().catch(() => null);
-  return trouverPalette((!session?.choixEnAttente && session?.reglages.palette) || (await cookies()).get(TEMOIN_PALETTE)?.value);
-};
+const paletteChoisie = async () => trouverPalette((await cookies()).get(TEMOIN_PALETTE)?.value);
 
 export const generateMetadata = async (): Promise<Metadata> => ({
   title: "Veille animation 3D",

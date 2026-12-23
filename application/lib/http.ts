@@ -1,7 +1,7 @@
 import "server-only";
 import { ErreurSaisie } from "./appareils.ts";
 
-export { UUID } from "./uuid.ts";
+export const UUID = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i;
 
 /** Répond en JSON : 400 pour une saisie refusée, 500 pour une panne, sans dévoiler de détail technique. */
 export async function repondre(action: () => Promise<Response>) {

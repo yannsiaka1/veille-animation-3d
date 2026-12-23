@@ -19,7 +19,7 @@ button { border: 0; padding: 0; background: none; text-align: left; cursor: poin
 button:active { transform: scale(.98); }
 button:disabled { opacity: .6; cursor: default; }
 :is(button, a, input):focus-visible { outline: 3px solid var(--encre); outline-offset: 2px; box-shadow: 0 0 0 2px var(--cle); }
-:is(h1, h2, .presentation)[tabindex]:focus { outline: none; }
+:is(h2, .presentation)[tabindex]:focus { outline: none; }
 h1 { font-size: 32px; line-height: 1.05; font-weight: 700; letter-spacing: -.01em; }
 h2, legend { font-size: 18px; line-height: 1.25; font-weight: 700; }
 svg { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
@@ -129,32 +129,6 @@ legend { padding: 0 0 4px; }
 .couleurs legend { font-size: 18px; }
 .filtre .pastille { display: grid; place-content: center; width: 28px; height: 28px; margin-left: -6px; border-radius: 8px; background: var(--bande); box-shadow: inset 0 0 0 1px var(--rail); }
 .pastille::before { content: ""; width: 11px; height: 11px; border-radius: 2px; background: var(--cle); transform: rotate(45deg); }
-
-/* Compte */
-.compte { max-width: 560px; }
-.compte .compte-retour { display: flex; margin: 0 0 6px -6px; }
-.compte h1 { margin-bottom: 8px; }
-.compte form { display: grid; gap: 14px; }
-.compte :is(.principal, .secondaire) { width: 100%; }
-.compte :is(.principal, .secondaire, section) + :is(.principal, .secondaire) { margin-top: 12px; }
-.compte :is(form, li, section) .avis { margin: 0; }
-.compte ol { margin: 0 0 18px; }
-.compte form + p { margin-top: 18px; }
-.compte section > .lien { display: block; margin: 8px auto 0; }
-.compte .studio .lien { flex: none; padding: 0 4px; }
-.page .compte-carte { display: block; margin: 16px 0; }
-.couleurs .avis { margin: 12px 0 0; }
-.compte-carte p { margin: 4px 0 12px; }
-.compte-carte p:last-child { margin-bottom: 0; }
-.compte-carte :is(.principal, .secondaire) { width: 100%; }
-.compte-carte ul { margin-top: 4px; }
-.note { font-size: 14px; color: var(--sourd); }
-.code { display: block; font-size: 14px; font-weight: 600; }
-.code span { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; max-width: 360px; margin-top: 6px; }
-.code i { display: grid; place-items: center; height: 56px; border: 1.5px solid var(--champ); border-radius: 12px; font-size: 24px; font-weight: 700; font-style: normal; }
-.code input { position: absolute; inset: 0; width: 100%; opacity: 0; font-size: 16px; }
-.code input:focus ~ [data-ici] { outline: 3px solid var(--principal); outline-offset: -2px; }
-.grand-code { font-size: 48px; line-height: 1.1; font-weight: 700; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
 
 /* Présentation : quatre scènes en fondu, jouées à la première ouverture. Le nom et les points ne bougent pas. */
 .presentation { position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; align-items: center; overflow: hidden auto; padding: calc(24px + env(safe-area-inset-top)) 22px calc(20px + env(safe-area-inset-bottom)); background: var(--bande); color: var(--sur-bande); touch-action: pan-y; user-select: none; -webkit-user-select: none; }

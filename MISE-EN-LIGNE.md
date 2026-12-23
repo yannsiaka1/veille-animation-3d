@@ -24,16 +24,7 @@ Dans le dépôt : **Settings > Secrets and variables > Actions**.
 - Onglet **Secrets** : `ROBOT_SECRET`, la même valeur que chez Vercel.
 - Onglet **Variables** : `APP_URL`, l'adresse de l'application.
 
-## 5. Les comptes (Supabase, facultatif)
-Dans **Authentication > URL Configuration** :
-- **Site URL** : l'adresse de l'application.
-- **Redirect URLs** : la même adresse, suivie de `/connexion*`.
-
-`SUPABASE_URL` et `SUPABASE_PUBLISHABLE_KEY`, chez Vercel, remplacent le projet Supabase inscrit dans `lib/courriel.ts`. L'envoi inclus de Supabase n'écrit qu'aux membres du projet, deux courriels par heure.
-
-Quand `application/db/schema.sql` change, relance-le dans **SQL Editor** avant d'envoyer le code : il garde les données déjà là.
-
-## 6. Tes appareils
+## 5. Tes appareils
 1. Ouvre l'application, va dans **Réglages**, installe-la, puis active les alertes. Sur iPhone, installe-la d'abord depuis Safari : Partager, puis « Sur l'écran d'accueil ».
 2. Touche **Envoyer une alerte d'essai**.
 3. GitHub peut suspendre le robot si le dépôt ne change pas pendant 60 jours. Il prévient par courriel : un clic sur **Enable workflow**, dans l'onglet Actions, le relance.

@@ -1,18 +1,29 @@
 "use client";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Preferences } from "@/lib/types";
-import { appeler, Refus } from "./appeler";
 
 export type EtatAlertes = "chargement" | "impossibles" | "a-installer" | "bloquees" | "inactives" | "actives";
 type Appareil = { id: string; preferences: Preferences };
+
+class Refus extends Error { constructor(message: string, readonly code: number) { super(message); } }
+
+async function appeler(methode: string, chemin: string, corps?: unknown) {
+  let r: Response;
+  try {
+    r = await fetch(chemin, { method: methode, headers: corps ? { "Content-Type": "application/json" } : undefined, body: corps ? JSON.stringify(corps) : undefined });
+  } catch {
+    throw new Refus("Pas de connexion. Réessaie quand tu seras en ligne.", 0);
+  }
+  if (!r.ok) throw new Refus((await r.json().catch(() => null))?.erreur ?? "Le serveur ne répond pas. Réessaie dans un instant.", r.status);
+  return r.status === 204 ? null : r.json();
+}
 
 const enOctets = (cle: string) => Uint8Array.from(atob(cle.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
 const memeCle = (a: ArrayBuffer | null, b: Uint8Array) => { const x = a && new Uint8Array(a); return !!x && x.length === b.length && x.every((v, i) => v === b[i]); };
 const iOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 const nomAppareil = () => (iOS() ? "iPhone ou iPad" : /Android/.test(navigator.userAgent) ? "Android" : /Windows/.test(navigator.userAgent) ? "Windows" : /Mac/.test(navigator.userAgent) ? "Mac" : "Autre");
 
-/** « partagees » : les choix du compte, qui ont pu changer sur un autre appareil. */
-export function useAlertes(clePublique: string, partagees: Preferences | null) {
+export function useAlertes(clePublique: string) {
   const [etat, setEtat] = useState<EtatAlertes>("chargement");
   const [appareil, setAppareil] = useState<Appareil | null>(null);
   const [message, setMessage] = useState<{ texte: string; erreur: boolean } | null>(null);
@@ -37,9 +48,6 @@ export function useAlertes(clePublique: string, partagees: Preferences | null) {
     })().catch((e) => { setEtat("inactives"); setMessage({ texte: e instanceof Refus ? e.message : "Les alertes n’ont pas pu être vérifiées. Recharge la page.", erreur: true }); });
   }, [clePublique, inscrire]);
 
-  const version = JSON.stringify(partagees);
-  useEffect(() => { const p = JSON.parse(version); if (p) setAppareil((a) => a && { ...a, preferences: p }); }, [version]);
-
   const faire = async (action: () => Promise<string | void>) => {
     setOccupe(true); setMessage(null);
     try {
@@ -54,7 +62,7 @@ export function useAlertes(clePublique: string, partagees: Preferences | null) {
   };
 
   return {
-    etat, message, occupe, id: appareil?.id ?? null, preferences: appareil?.preferences ?? null,
+    etat, message, occupe, preferences: appareil?.preferences ?? null,
     activer: () => faire(async () => {
       const permission = await Notification.requestPermission();
       if (permission !== "granted") { setEtat(permission === "denied" ? "bloquees" : "inactives"); return; }
@@ -72,10 +80,7 @@ export function useAlertes(clePublique: string, partagees: Preferences | null) {
       if (!appareil) return;
       const avant = appareil, preferences = { ...appareil.preferences, ...plus }, numero = ++demande.current;
       setAppareil({ ...appareil, preferences }); setMessage(null);
-      try {
-        const aJour = await appeler("PATCH", `/api/appareils/${appareil.id}`, plus);
-        if (numero === demande.current) setAppareil(aJour);
-      }
+      try { await appeler("PATCH", `/api/appareils/${appareil.id}`, preferences); }
       catch (e) { if (numero === demande.current) { setAppareil(avant); setMessage({ texte: `Choix non enregistré. ${(e as Error).message}`, erreur: true }); } }
     },
   };
