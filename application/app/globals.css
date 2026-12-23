@@ -126,35 +126,37 @@ legend { padding: 0 0 4px; }
 .filtre .pastille { display: grid; place-content: center; width: 28px; height: 28px; margin-left: -6px; border-radius: 8px; background: var(--bande); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .35); }
 .pastille::before { content: ""; width: 11px; height: 11px; border-radius: 2px; background: var(--cle); transform: rotate(45deg); }
 
-/* Présentation : quatre scènes, jouées à la première ouverture */
-.presentation { position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; align-items: center; overflow: hidden auto; padding: calc(16px + env(safe-area-inset-top)) 22px calc(20px + env(safe-area-inset-bottom)); background: var(--bande); color: var(--sur-bande); }
+/* Présentation : quatre scènes en fondu, jouées à la première ouverture. Le nom et les points ne bougent pas. */
+.presentation { position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; align-items: center; overflow: hidden auto; padding: calc(24px + env(safe-area-inset-top)) 22px calc(20px + env(safe-area-inset-bottom)); background: var(--bande); color: var(--sur-bande); touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .presentation button:focus-visible { outline-color: var(--sur-bande); }
-.avance { display: flex; gap: 6px; align-items: center; width: 100%; max-width: 560px; }
-.avance div { flex: 1; display: flex; gap: 6px; margin-right: 6px; }
-.avance span { flex: 1; height: 5px; border-radius: 3px; background: var(--rail); overflow: hidden; }
-.avance i { display: block; height: 100%; background: var(--cle); transform: scaleX(0); transform-origin: left; }
-.avance [data-etat] i { transform: none; }
-.avance [data-etat="en-cours"]:not(:last-child) i { animation: remplit 5.2s linear; }
-.pause { display: grid; place-items: center; width: 44px; height: 44px; }
-.passer { min-height: 44px; padding: 0 6px; font-weight: 600; text-align: center; }
-[data-pause] .avance i { animation-play-state: paused !important; }
-.scene { flex: 1 0 auto; display: grid; place-items: center; min-height: 280px; }
-.scene > div { position: relative; width: 340px; height: 270px; }
-.scene span, .scene i, .scene .rangee, .scene .region { position: absolute; }
-.propos { display: flex; flex-direction: column; flex: none; width: 100%; max-width: 560px; min-height: 270px; }
-.texte { animation: descend .45s var(--elan) backwards; }
-.propos h1 { font-size: 34px; text-wrap: balance; }
-.propos p { margin-top: 12px; font-size: 17px; line-height: 1.45; color: var(--doux); }
-.actions { display: grid; gap: 4px; margin-top: auto; padding-top: 18px; }
-.appel { min-height: 56px; border-radius: 14px; background: var(--cle); color: var(--sur-cle); font-size: 18px; font-weight: 700; text-align: center; }
+.presentation[data-part] { pointer-events: none; animation: disparait .3s forwards; }
+.passer { position: absolute; top: calc(12px + env(safe-area-inset-top)); right: 16px; z-index: 1; min-height: 44px; padding: 0 12px; font-weight: 600; }
+.passer:not(:focus-visible) { clip-path: inset(50%); }
+.enseigne { display: flex; align-items: center; gap: 14px; margin-top: 4dvh; font-size: 22px; font-weight: 700; }
+.enseigne i { width: 20px; height: 20px; border-radius: 4px; background: var(--cle); transform: rotate(45deg); }
+.scenes { flex: 1 0 auto; display: grid; width: 100%; max-width: 560px; }
+.scene { grid-area: 1 / 1; display: flex; flex-direction: column; align-items: center; justify-content: center; animation: parait .3s backwards; }
+.scene[data-sort] { opacity: 0; animation: disparait .3s; }
+.dessin { display: grid; place-items: center; min-height: 280px; }
+.dessin > div { position: relative; width: 340px; height: 270px; }
+.dessin span, .dessin i, .dessin .rangee, .dessin .region { position: absolute; }
+.scene h1 { min-height: 3.6em; margin-top: 20px; font-size: 26px; line-height: 1.2; text-align: center; text-wrap: balance; }
+.appel { width: 220px; min-height: 54px; margin-top: 8px; border-radius: 14px; background: var(--cle); color: var(--sur-cle); font-size: 18px; font-weight: 700; text-align: center; }
+.scene:not(:has(.appel))::after { content: ""; height: 62px; }
+.points { display: flex; }
+.points button { display: grid; place-items: center; min-width: 24px; height: 44px; padding: 0 5px; }
+.points i { display: block; width: 12px; height: 12px; border-radius: 6px; background: var(--cle); transition: width .3s var(--elan); }
+.points [aria-current] i { width: 32px; }
+.rythme { animation: attend 3.4s linear; }
+.presentation:active .rythme { animation-play-state: paused; }
 
-.scene .cle { width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 3px; background: var(--cle); transform: rotate(45deg); animation: pose .45s var(--d) var(--ressort) backwards; }
-.scene .cle.passee { background: var(--passee); }
+.dessin .cle { width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 3px; background: var(--cle); transform: rotate(45deg); animation: pose .45s var(--d) var(--ressort) backwards; }
+.dessin .cle.passee { background: var(--passee); }
 .sol { inset: 232px 0 auto; height: 3px; border-radius: 2px; background: var(--rail); }
 .trace { width: 32px; height: 32px; border: 2px solid var(--doux); border-radius: 50%; animation: parait .3s var(--d) backwards; }
 .balle { left: 248px; top: 186px; animation: roule 2.4s linear backwards; }
 .balle, .balle span { display: block; width: 46px; height: 46px; }
-.scene .balle span { position: static; }
+.dessin .balle span { position: static; }
 .balle > span { animation: rebond 2.4s backwards; }
 .balle > span > span { transform-origin: 50% 100%; animation: ecrase 2.4s linear backwards; }
 .balle > span > span > span { border-radius: 5px; background: var(--cle); transform: rotate(45deg); animation: devient-cle .45s 2.45s var(--ressort) backwards; }
@@ -178,15 +180,19 @@ legend { padding: 0 0 4px; }
 .region > span > span { top: 22px; }
 .region:not(.choisie) > span > span { opacity: .5; transform: scale(.45); animation: s-efface .5s 1.9s var(--elan) backwards; }
 .choisie b { background: var(--cle); border-color: var(--cle); color: var(--sur-cle); animation: choisit .3s 1.7s backwards; }
-@media (max-width: 380px), (max-height: 700px) { .scene { min-height: 226px; } .scene > div { margin: -28px -34px; transform: scale(.8); } .propos { min-height: 236px; } .propos h1 { font-size: 30px; } }
-/* Téléphone couché : le dessin à gauche, le texte à droite. */
+@media (max-width: 380px), (max-height: 700px) { .dessin { min-height: 226px; } .dessin > div { margin: -28px -34px; transform: scale(.8); } .scene h1 { margin-top: 12px; font-size: 23px; } .enseigne { margin-top: 0; } }
+/* Téléphone couché : le dessin à gauche, la phrase à droite. */
 @media (max-height: 520px) and (min-width: 600px) {
-  .presentation { display: grid; grid-template: auto minmax(0, 1fr) / 1fr 1fr; column-gap: 24px; }
-  .avance { grid-column: 1 / -1; max-width: none; }
-  .propos { align-self: stretch; min-height: 0; padding-top: 12px; }
+  .presentation { padding-block: 12px 4px; }
+  .scenes { max-width: 760px; }
+  .scene { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; align-content: center; justify-items: center; }
+  .dessin { grid-row: 1 / 3; }
+  .scene h1 { min-height: 0; margin: 0; align-self: end; }
+  .scene:not(:has(.appel)) h1 { grid-row: 1 / 3; align-self: center; }
+  .scene:not(:has(.appel))::after { content: none; }
+  .appel { align-self: start; margin-top: 16px; }
 }
-@media (min-width: 1000px) and (min-height: 800px) { .scene > div { transform: scale(1.25); } }
-@media (prefers-reduced-motion: reduce) { .pause { display: none; } }
+@media (min-width: 1000px) and (min-height: 800px) { .dessin { min-height: 350px; } .dessin > div { transform: scale(1.25); } .scene h1 { font-size: 30px; } }
 
 .panne { min-height: 100dvh; display: grid; place-content: center; justify-items: start; gap: 14px; padding: 24px; }
 
@@ -213,7 +219,8 @@ legend { padding: 0 0 4px; }
 @keyframes descend { from { opacity: 0; transform: translateY(-10px); } }
 @keyframes entre { from { opacity: 0; transform: translateX(28px); } }
 @keyframes pose { from { opacity: 0; transform: rotate(45deg) scale(0); } }
-@keyframes remplit { from { transform: scaleX(0); } }
+@keyframes attend { to { opacity: 1; } }
+@keyframes disparait { from { opacity: 1; } to { opacity: 0; } }
 @keyframes parait { from { opacity: 0; } }
 @keyframes trace-ligne { from { transform: scaleX(0); } }
 @keyframes balaie { from { left: 0; } }

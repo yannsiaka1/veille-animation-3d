@@ -49,7 +49,7 @@ function Contenu({ donnees, clePublique, premiereFois, rendueLe }: Props) {
 
   return (
     <>
-    {presente && <Presentation alertes={alertes} fermer={finir} versReglages={() => aller("?page=reglages")} />}
+    {presente && <Presentation fermer={finir} />}
     <div className="appli" inert={presente}>
       <nav className="onglets" aria-label="Sections">
         <strong className="marque">Veille animation 3D</strong>

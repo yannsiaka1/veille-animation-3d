@@ -1,64 +1,76 @@
 "use client";
-import { useEffect, useRef, useState, type CSSProperties } from "react";
-import type { Alertes } from "./useAlertes";
+import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from "react";
 
 const SCENES = [
-  { titre: "Bienvenue", texte: "Cette application repère pour toi les postes en animation 3D publiés au Canada.", Dessin: Balle },
-  { titre: "Tous les studios sur une même ligne du temps", texte: "Chaque losange est une offre, placée à sa date : animation, effets visuels ou jeu vidéo.", Dessin: Pistes },
-  { titre: "Une offre paraît, tes appareils sonnent", texte: "Le robot passe toutes les 5 minutes. Touche l’alerte pour ouvrir l’offre.", Dessin: Alerte },
-  { titre: "Garde seulement ce qui te concerne", texte: "Filtre par région, type d’animation et niveau. Choisis tes régions d’alerte dans les Réglages.", Dessin: Tri },
+  { phrase: "Bienvenue ! On repère pour toi les postes en animation 3D au Canada.", Dessin: Balle },
+  { phrase: "Tous les studios se suivent sur une même ligne du temps.", Dessin: Pistes },
+  { phrase: "Une offre paraît, et tes appareils sonnent.", Dessin: Alerte },
+  { phrase: "Garde seulement les régions et les postes qui te concernent.", Dessin: Tri },
 ];
+const DERNIERE = SCENES.length - 1;
 
 /** Style avec variables CSS : --d est le délai d'entrée. */
 const style = (s: Record<string, string | number>) => s as CSSProperties;
 
-export function Presentation({ alertes, fermer, versReglages }: { alertes: Alertes; fermer: () => void; versReglages: () => void }) {
-  const [etape, setEtape] = useState(0), [pause, setPause] = useState(false), cadre = useRef<HTMLElement>(null), avant = useRef<Element>(null);
-  const { titre: nom, texte, Dessin } = SCENES[etape], derniere = etape === SCENES.length - 1;
-  const suivante = () => setEtape((e) => Math.min(e + 1, SCENES.length - 1));
+export function Presentation({ fermer }: { fermer: () => void }) {
+  // « avant » reste affichée le temps du fondu. « seule » : les scènes avancent sans aide, jusqu'au premier geste.
+  const [{ etape, avant, seule }, setVue] = useState({ etape: 0, avant: -1, seule: true }), [part, setPart] = useState(false);
+  const cadre = useRef<HTMLElement>(null), origine = useRef<Element>(null), appui = useRef<{ x: number; y: number; t: number }>(null);
+  const aller = (vers: number, geste = true) => setVue((v) => {
+    const etape = Math.max(0, Math.min(vers, DERNIERE));
+    return etape === v.etape ? { ...v, seule: v.seule && !geste } : { etape, avant: v.etape, seule: v.seule && !geste };
+  });
+  // Le fondu de sortie n'existe pas quand le système demande moins de mouvement : on ferme alors tout de suite.
+  const sortir = () => (matchMedia("(prefers-reduced-motion: reduce)").matches ? fermer() : setPart(true));
 
   useEffect(() => {
-    avant.current ??= document.activeElement;
+    origine.current ??= document.activeElement;
     cadre.current?.focus();
     // À la fermeture, le clavier repart du bouton qui avait ouvert la présentation.
-    return () => (avant.current as HTMLElement | null)?.focus();
+    return () => (origine.current as HTMLElement | null)?.focus();
   }, []);
   useEffect(() => {
-    // Le bouton touché peut disparaître à la dernière scène : on ne perd pas la place du clavier.
-    if (!cadre.current?.contains(document.activeElement)) cadre.current?.focus();
-  }, [etape]);
-  useEffect(() => {
-    const touche = (e: KeyboardEvent) => { if (e.key === "Escape") fermer(); };
+    const touche = (e: KeyboardEvent) => {
+      if (e.key === "Escape") fermer();
+      if (e.key === "ArrowRight") aller(etape + 1);
+      if (e.key === "ArrowLeft") aller(etape - 1);
+    };
     addEventListener("keydown", touche);
     return () => removeEventListener("keydown", touche);
-  }, [fermer]);
+  }, [fermer, etape]);
+
+  /** Glisser change de scène ; toucher l'écran passe à la suivante ; garder le doigt posé met en pause. */
+  const lever = (e: PointerEvent) => {
+    const a = appui.current;
+    appui.current = null;
+    if (!a || (e.target as Element).closest("button")) return;
+    const dx = e.clientX - a.x, dy = e.clientY - a.y;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) aller(etape + (dx < 0 ? 1 : -1));
+    else if (Math.hypot(dx, dy) < 10 && e.timeStamp - a.t < 350) aller(etape + 1);
+  };
 
   return (
-    <section ref={cadre} tabIndex={-1} className="presentation" data-pause={pause || undefined} aria-label="Présentation de l’application">
-      <div className="avance">
-        {/* La barre qui se remplit fait avancer la scène : sans animation (réglage du système), rien n'avance tout seul. */}
-        <div aria-hidden="true">{SCENES.map((s, i) => <span key={s.titre} data-etat={i < etape ? "faite" : i === etape ? "en-cours" : undefined}><i onAnimationEnd={i === etape && !derniere ? suivante : undefined} /></span>)}</div>
-        {!derniere && (
-          <button className="pause" onClick={() => setPause(!pause)} aria-label={pause ? "Reprendre" : "Mettre en pause"}>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d={pause ? "M8 5l11 7-11 7z" : "M8 5v14M16 5v14"} /></svg>
-          </button>
-        )}
-        <button className="passer" onClick={fermer}>Passer</button>
-      </div>
-      <div className="scene" aria-hidden="true"><div key={etape}><Dessin /></div></div>
-      <div className="propos">
-        <div aria-live="polite">
-          <div key={etape} className="texte">
-            <h1>{nom}</h1>
-            <p>{texte}</p>
+    <section ref={cadre} tabIndex={-1} className="presentation" data-part={part || undefined} aria-label="Présentation de l’application"
+      onPointerDown={(e) => { appui.current = { x: e.clientX, y: e.clientY, t: e.timeStamp }; }} onPointerUp={lever} onPointerCancel={() => { appui.current = null; }}
+      onAnimationEnd={(e) => { if (part && e.target === e.currentTarget) fermer(); }}>
+      <button className="passer" onClick={sortir}>Passer la présentation</button>
+      <strong className="enseigne"><i aria-hidden="true" />Veille animation 3D</strong>
+      <div className="scenes" aria-live="polite">
+        {SCENES.map(({ phrase, Dessin }, i) => (i === etape || i === avant) && (
+          <div key={i} className="scene" data-sort={i === avant || undefined} aria-hidden={i === avant || undefined} inert={i === avant}>
+            <div className="dessin" aria-hidden="true"><div><Dessin /></div></div>
+            <h1>{phrase}</h1>
+            {i === DERNIERE && <button className="appel" onClick={sortir}>Commencer</button>}
           </div>
-        </div>
-        <div className="actions">
-          {!derniere ? <button className="appel" onClick={suivante}>Suivant</button>
-            : alertes.etat === "inactives" ? <><button className="appel" onClick={() => { alertes.activer(); fermer(); }}>Activer les alertes</button><button className="passer" onClick={fermer}>Voir les offres d’abord</button></>
-            : alertes.etat === "a-installer" ? <><button className="appel" onClick={() => { fermer(); versReglages(); }}>Voir comment l’installer</button><button className="passer" onClick={fermer}>Voir les offres d’abord</button></>
-            : <button className="appel" onClick={fermer}>Voir les offres</button>}
-        </div>
+        ))}
+      </div>
+      <div className="points">
+        {/* L'animation du point actif donne le rythme : sans animation (réglage du système), rien n'avance tout seul. */}
+        {SCENES.map((s, i) => (
+          <button key={s.phrase} aria-label={`Écran ${i + 1} sur ${SCENES.length}`} aria-current={i === etape ? "step" : undefined} onClick={() => aller(i)}>
+            <i className={i === etape && seule && i < DERNIERE ? "rythme" : undefined} onAnimationEnd={() => aller(i + 1, false)} />
+          </button>
+        ))}
       </div>
     </section>
   );
