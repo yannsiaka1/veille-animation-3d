@@ -57,6 +57,9 @@ class Tri(unittest.TestCase):
         offres = [o("A1", "Animator - Expression of Interest"), o("A2", "Animator", publiee="2019-04-30T00:00:00Z"), o("A3", "Animator", publiee=None)]
         self.assertEqual([x["cle"][-2:] for x in c.retenir(offres, SRC, TOUT, RIEN)], ["A3"])
 
+    def test_mode_de_travail_colle_a_la_ville(self):
+        self.assertEqual([(x["lieu"], x["distance"]) for x in (o(lieu="Vancouver-Onsite"), o(lieu="Canada-Remote / Spain-Remote"))], [("Vancouver", False), ("Canada / Spain", True)])
+
     def test_lieu_par_defaut(self):
         self.assertEqual(c.retenir([o(lieu="")], {**SRC, "lieu": "Halifax, NS"}, TOUT, RIEN)[0]["regions"], ["ATLANTIQUE"])
         self.assertEqual(c.retenir([o(lieu="Lieu inconnu")], {**SRC, "lieu": "Halifax, NS"}, TOUT, RIEN), [])

@@ -77,6 +77,8 @@ def lieux(liste):
 
 
 def offre(source, ref, titre, lieu, url, publiee=None, emploi=None, distance=False, langue=""):
+    distance = distance or bool(re.search(r"canada-remote", lieu, re.I))
+    lieu = re.sub(r"-(?:onsite|hybrid|remote)\b", "", lieu, flags=re.I)  # « Vancouver-Onsite »
     return {"cle": f"{source['type']}:{source['id'].lower()}:{ref}", "titre": re.sub(r"\s+", " ", titre).strip(), "lieu": lieu.strip(", "), "url": url,
             "publiee": date_iso(publiee), "emploi": type_emploi(emploi), "distance": bool(distance), "langue": langue}
 
