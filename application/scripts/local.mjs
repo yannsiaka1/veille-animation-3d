@@ -20,6 +20,7 @@ ROBOT_SECRET=${randomBytes(32).toString("hex")}
 `);
 }
 const db = await PGlite.create("./.pglite");
+await db.exec("create schema if not exists auth; create table if not exists auth.users (id uuid primary key, email text);"); // tenue par Supabase en ligne
 await db.exec(await readFile(new URL("db/schema.sql", racine), "utf8"));
 await new PGLiteSocketServer({ db, port: PORT_BASE, host: "127.0.0.1" }).start();
 const next = spawn(process.execPath, ["node_modules/next/dist/bin/next", process.argv[2] === "start" ? "start" : "dev", "-p", process.env.PORT ?? "3000"], { stdio: "inherit" });

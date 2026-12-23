@@ -5,12 +5,13 @@ import { REGIONS, SECTEURS, type Preferences, type Region, type Secteur } from "
 const APPAREILS_MAX = 200;
 export class ErreurSaisie extends Error {}
 
-export function lirePreferences(brut: unknown): Preferences {
-  const p = brut as Preferences | null;
-  const choix = (v: unknown, permis: readonly string[]) => Array.isArray(v) && v.every((x) => permis.includes(x));
-  if (!p || !choix(p.secteurs, SECTEURS) || !choix(p.regions, REGIONS) || typeof p.distance !== "boolean" || typeof p.silenceNuit !== "boolean")
-    throw new ErreurSaisie("Préférences invalides.");
-  return { secteurs: [...new Set(p.secteurs)], regions: [...new Set(p.regions)], distance: p.distance, silenceNuit: p.silenceNuit };
+/** Les choix modifiés seulement : un appareil resté ouvert ne doit pas renvoyer ses vieux réglages. */
+export function lirePreferences(brut: unknown): Partial<Preferences> {
+  const { secteurs, regions, distance, silenceNuit } = (brut ?? {}) as Partial<Preferences>;
+  const choix = (v: unknown, permis: readonly string[]) => v === undefined || (Array.isArray(v) && v.every((x) => permis.includes(x)));
+  const oui = (v: unknown) => v === undefined || typeof v === "boolean";
+  if (!choix(secteurs, SECTEURS) || !choix(regions, REGIONS) || !oui(distance) || !oui(silenceNuit)) throw new ErreurSaisie("Préférences invalides.");
+  return { secteurs: secteurs && [...new Set(secteurs)], regions: regions && [...new Set(regions)], distance, silenceNuit };
 }
 
 export function lireAbonnement(brut: unknown): Cible {
@@ -39,10 +40,11 @@ export async function inscrire(sql: Sql, c: Cible, nom: string, ancien?: string)
   return versPrefs(ligne);
 }
 
-export async function changerPreferences(sql: Sql, id: string, p: Preferences) {
+export async function changerPreferences(sql: Sql, id: string, p: Partial<Preferences>) {
+  const liste = (v: string[]) => sql`array(select jsonb_array_elements_text(${sql.json(v)}))`;
   const [ligne] = await sql<LignePrefs[]>`
-    update appareils set secteurs = array(select jsonb_array_elements_text(${sql.json(p.secteurs)})),
-      regions = array(select jsonb_array_elements_text(${sql.json(p.regions)})), distance = ${p.distance}, silence_nuit = ${p.silenceNuit}
+    update appareils set secteurs = ${p.secteurs ? liste(p.secteurs) : sql`secteurs`}, regions = ${p.regions ? liste(p.regions) : sql`regions`},
+      distance = ${p.distance ?? sql`distance`}, silence_nuit = ${p.silenceNuit ?? sql`silence_nuit`}
     where id = ${id} returning id, secteurs, regions, distance, silence_nuit`;
   return ligne ? versPrefs(ligne) : null;
 }

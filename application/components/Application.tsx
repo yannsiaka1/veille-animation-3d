@@ -1,8 +1,9 @@
 "use client";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useCallback, useEffect, useState } from "react";
-import { retenir, TEMOIN_PRESENTATION } from "@/lib/palettes";
-import type { Donnees } from "@/lib/types";
+import { retenir, TEMOIN_PALETTE, TEMOIN_PRESENTATION } from "@/lib/palettes";
+import type { Compte, Donnees } from "@/lib/types";
+import { Connexion, MonCompte, QuelsReglages } from "./Compte";
 import { Offres } from "./Offres";
 import { Presentation } from "./Presentation";
 import { Reglages } from "./Reglages";
@@ -15,15 +16,15 @@ const PAGES = [
   { id: "reglages", nom: "Réglages", icone: "M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4" },
 ];
 
-type Props = { donnees: Donnees; clePublique: string; premiereFois: boolean; rendueLe: string };
+type Props = { donnees: Donnees; compte: Compte | null; clePublique: string; premiereFois: boolean; rendueLe: string };
 export const Application = (props: Props) => <Suspense><Contenu {...props} /></Suspense>;
 
-function Contenu({ donnees, clePublique, premiereFois, rendueLe }: Props) {
-  const routeur = useRouter(), params = useSearchParams(), alertes = useAlertes(clePublique);
+function Contenu({ donnees, compte, clePublique, premiereFois, rendueLe }: Props) {
+  const routeur = useRouter(), params = useSearchParams(), choixEnAttente = !!compte?.choixEnAttente, alertes = useAlertes(clePublique, choixEnAttente ? null : compte?.reglages.preferences ?? null);
   const [maintenant, setMaintenant] = useState(() => Date.parse(rendueLe));
   const [presente, setPresente] = useState(premiereFois);
   const finir = useCallback(() => { retenir(TEMOIN_PRESENTATION, "vue"); setPresente(false); }, []);
-  const demandee = params.get("page"), page = PAGES.some((p) => p.id === demandee) ? demandee! : "offres", offreId = params.get("offre");
+  const demandee = params.get("page"), dansCompte = demandee === "connexion" || demandee === "compte", page = dansCompte ? "reglages" : PAGES.some((p) => p.id === demandee) ? demandee! : "offres", offreId = params.get("offre");
 
   useEffect(() => {
     // À jour quand on revient dans l'application, quand une alerte arrive, et toutes les 5 minutes.
@@ -37,6 +38,10 @@ function Contenu({ donnees, clePublique, premiereFois, rendueLe }: Props) {
     navigator.serviceWorker?.addEventListener("message", recevoir);
     return () => { clearInterval(horloge); clearInterval(relecture); document.removeEventListener("visibilitychange", rafraichir); navigator.serviceWorker?.removeEventListener("message", recevoir); };
   }, [routeur]);
+
+  // Les couleurs du compte restent sur l'appareil, même après la déconnexion.
+  const couleurs = !choixEnAttente && compte?.reglages.palette;
+  useEffect(() => { if (couleurs) retenir(TEMOIN_PALETTE, couleurs); }, [couleurs]);
 
   useEffect(() => {
     // Le navigateur propose l'installation une seule fois, parfois avant l'ouverture des Réglages : on garde l'invitation.
@@ -61,7 +66,8 @@ function Contenu({ donnees, clePublique, premiereFois, rendueLe }: Props) {
       </nav>
       {page === "offres" && <Offres donnees={donnees} maintenant={maintenant} offreId={offreId} alertes={alertes} ouvrir={(id) => aller(id ? `?offre=${id}` : "")} versReglages={() => aller("?page=reglages")} />}
       {page === "studios" && <Studios studios={donnees.studios} />}
-      {page === "reglages" && <Reglages alertes={alertes} revoir={() => setPresente(true)} />}
+      {page === "reglages" && !dansCompte && <Reglages alertes={alertes} compte={compte} aller={aller} revoir={() => setPresente(true)} />}
+      {dansCompte && (!compte ? <Connexion aller={aller} /> : choixEnAttente ? <QuelsReglages compte={compte} alertes={alertes} /> : <MonCompte compte={compte} alertes={alertes} aller={aller} relire={() => routeur.refresh()} />)}
     </div>
     </>
   );
