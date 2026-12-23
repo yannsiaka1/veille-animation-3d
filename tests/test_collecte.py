@@ -116,6 +116,29 @@ class Lecteurs(unittest.TestCase):
         lu = self.lire("cinesite", "https://cinesite.com/job-vacancies/", {"https://cinesite.com/job-vacancies/": '<input type="hidden" class="bamboo-endpoint" value="https://cinesite.com/api">', "https://cinesite.com/api": c.json.dumps(postes)})
         self.assertEqual(lu[0][1], "Animateur"); self.assertNotEqual(lu[0][0], lu[1][0])
 
+    def test_netflix_retire_le_nom_du_studio_du_titre(self):
+        poste = lambda n, titre: {"id": n, "name": titre + " - Netflix Animation Studios", "locations": ["Vancouver,Canada"], "t_create": 1794528000, "canonicalPositionUrl": f"https://n.net/{n}"}
+        base = "https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&location=Vancouver&start="
+        pages = {base + "0&": {"count": 11, "positions": [poste(n, "Matte Painting Supervisor") for n in range(10)]}, base + "10&": {"count": 11, "positions": [poste(10, "Animator")]}}
+        with mock.patch.object(c, "telecharger", lambda url, **_: next(c.json.dumps(r) for debut, r in pages.items() if url.startswith(debut))):
+            lu = c.netflix({"type": "netflix", "id": "Vancouver"})
+        self.assertEqual(len(lu), 11)
+        self.assertEqual([(x["titre"], x["regions"], x["publiee"][:4]) for x in c.retenir(lu, SRC, TOUT, RIEN)], [("Animator", ["BC"], "2026")])
+
+    def test_digital_domain_lit_le_bureau_et_donne_un_lien_https(self):
+        poste = "<item><title>{0}</title><link>http://careers.digitaldomain.com/application.php?job_id={1}</link><pubDate> Mon, 09 Nov 2026 00:00:00 PST</pubDate></item>"
+        lu = self.lire("digitaldomain", "http://d/rss", {"http://d/rss": poste.format("Animator : VC", "a") + poste.format("Animator : MR", "b") + poste.format("Animator : HY", "c")})
+        self.assertEqual([x[:3] for x in lu], [("digitaldomain:digitaldomain:a", "Animator", "Vancouver, BC"), ("digitaldomain:digitaldomain:b", "Animator", "Montréal, QC"), ("digitaldomain:digitaldomain:c", "Animator", "Lieu inconnu")])
+        self.assertTrue(all(x[3].startswith("https://") for x in lu))
+
+    def test_wordpress_ne_garde_que_les_postes(self):
+        articles = [{"id": 1, "title": {"rendered": "Animatrice/animateur s&#233;nior"}, "link": "https://e.com/1", "date": "2024-11-06T14:05:28"}, {"id": 2, "title": {"rendered": "Our new animation studio"}, "link": "https://e.com/2"}]
+        self.assertEqual(self.lire("wordpress", "e.com", {"https://e.com/wp-json": c.json.dumps(articles)}), [("wordpress:e.com:1", "Animatrice/animateur sénior", "", "https://e.com/1")])
+
+    def test_liens_toujours_en_https(self):
+        lu = self.lire("page", "https://e.com/jobs", {"https://e.com": '<a href="mailto:rh@e.com">Animator</a><a href="http://e.com/jobs/2">Lead Animator</a>'})
+        self.assertEqual([x[3] for x in lu], ["https://e.com/jobs", "https://e.com/jobs/2"])
+
 
 class Catalogue(unittest.TestCase):
     def test_studios(self):

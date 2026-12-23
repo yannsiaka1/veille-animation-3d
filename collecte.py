@@ -79,6 +79,7 @@ def lieux(liste):
 def offre(source, ref, titre, lieu, url, publiee=None, emploi=None, distance=False, langue=""):
     distance = distance or bool(re.search(r"canada-remote", lieu, re.I))
     lieu = re.sub(r"-(?:onsite|hybrid|remote)\b", "", lieu, flags=re.I)  # « Vancouver-Onsite »
+    url = re.sub(r"^http:", "https:", url)  # L'application refuse tout le relevé si un seul lien n'est pas en https.
     return {"cle": f"{source['type']}:{source['id'].lower()}:{ref}", "titre": re.sub(r"\s+", " ", titre).strip(), "lieu": lieu.strip(", "), "url": url,
             "publiee": date_iso(publiee), "emploi": type_emploi(emploi), "distance": bool(distance), "langue": langue}
 
@@ -250,7 +251,8 @@ def page(source):
             resultat.setdefault(ref, offre({"type": "page", "id": hote}, ref, titre, autres if regions(autres) else "", url))
 
     def lien(m):
-        ajouter([x for x in (texte(b) for b in re.split(r"<[^>]+>", m.group(2))) if x], urllib.parse.urljoin(source["id"], html.unescape(m.group(1))))
+        url = urllib.parse.urljoin(source["id"], html.unescape(m.group(1)))
+        ajouter([x for x in (texte(b) for b in re.split(r"<[^>]+>", m.group(2))) if x], url if url.startswith("http") else source["id"])  # « mailto: »
         return " "
 
     reste = re.sub(r"""<a\b[^>]*?href=["']([^"']+)["'][^>]*>(.*?)</a>""", lien, contenu, flags=re.S | re.I)
@@ -282,7 +284,39 @@ def cinesite(source):
     return [offre({"type": "cinesite", "id": "cinesite"}, identifiant(p["link"].split("//")[-1]), p["fullJobTitle"].split("--")[-1], p.get("location") or "Lieu inconnu", p["link"]) for p in postes]
 
 
-ADAPTATEURS = {f.__name__: f for f in (smartrecruiters, greenhouse, lever, recruitee, bamboohr, workable, breezy, workday, jobvite, jazzhr, zoho, teamtailor, ea, phenom, page, ukg, keywords, cinesite)}
+def netflix(source):
+    """Netflix Animation Studios. id : la ville. Le nom du studio, ajouté à la fin de chaque titre, ferait passer tous les postes pour de l'animation."""
+    resultat, debut = {}, 0
+    while True:
+        page = telecharger_json(f"https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&location={urllib.parse.quote(source['id'])}&start={debut}&num=10")
+        for p in page["positions"]:
+            titre = re.sub(r"\s*-\s*Netflix Animation Studios\s*$", "", p["name"], flags=re.I)
+            creee = p.get("t_create")
+            resultat[p["id"]] = offre(source, p["id"], titre, lieux([l.replace(",", ", ") for l in p.get("locations") or [p.get("location") or "Lieu inconnu"]]), p["canonicalPositionUrl"], creee and creee * 1000)
+        debut += 10
+        if not page["positions"] or debut >= min(page["count"], 100):
+            return list(resultat.values())
+
+
+def digitaldomain(source):
+    """Digital Domain. id : son flux d'offres. Le code du bureau est à la fin du titre : « Animator : VC ».
+    Ses fiches n'existent pas en https : l'offre mène au site du studio (lien Careers)."""
+    bureaux, resultat = {"VC": "Vancouver, BC", "MR": "Montréal, QC"}, []
+    for poste in re.findall(r"<item>(.*?)</item>", telecharger(source["id"]), re.S):
+        titre, lien, jour = (texte(html.unescape((re.search(rf"<{c}>(.*?)</{c}>", poste, re.S) or ["", ""])[1])) for c in ("title", "link", "pubDate"))
+        titre, _, code = titre.rpartition(" : ")
+        publiee = parsedate_to_datetime(jour).isoformat() if jour else None
+        resultat.append(offre({"type": "digitaldomain", "id": "digitaldomain"}, lien.rsplit("=", 1)[-1], titre, bureaux.get(code, "Lieu inconnu"), "https://digitaldomain.com/", publiee))
+    return resultat
+
+
+def wordpress(source):
+    """Site WordPress où chaque offre est un article daté, ce qui permet d'écarter les annonces oubliées. id : l'hôte."""
+    articles = telecharger_json(f"https://{source['id']}/wp-json/wp/v2/posts?per_page=50")
+    return [offre(source, a["id"], texte(a["title"]["rendered"]), "", a["link"], a.get("date")) for a in articles if POSTE.search(texte(a["title"]["rendered"]))]
+
+
+ADAPTATEURS = {f.__name__: f for f in (smartrecruiters, greenhouse, lever, recruitee, bamboohr, workable, breezy, workday, jobvite, jazzhr, zoho, teamtailor, ea, phenom, page, ukg, keywords, cinesite, netflix, digitaldomain, wordpress)}
 
 
 def source_de(studio):

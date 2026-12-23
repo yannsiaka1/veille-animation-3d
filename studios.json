@@ -1292,9 +1292,14 @@
    "region": "Montréal",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://ratloopgamescanada.com/careers",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "page",
+    "id": "https://ratloopgamescanada.com/careers",
+    "lieu": "Montréal, QC"
+   }
   },
   {
    "name": "Sauropod Studio",
@@ -1780,7 +1785,12 @@
    "url": "",
    "careers": "https://www.ninedotsstudio.com/fr/careers",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "page",
+    "id": "https://www.ninedotsstudio.com/fr/careers",
+    "lieu": "Québec, QC"
+   }
   },
   {
    "name": "BKOM Studios",
@@ -1807,9 +1817,14 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://sarbakanstudio.com/en/carreer/",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "wordpress",
+    "id": "sarbakanstudio.com",
+    "lieu": "Québec, QC"
+   }
   },
   {
    "name": "Larian Studios",
@@ -1884,9 +1899,14 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://cradlegames.com/index.php/jobs",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "page",
+    "id": "https://cradlegames.com/index.php/jobs",
+    "lieu": "Québec, QC"
+   }
   },
   {
    "name": "Dragon Slumber",
@@ -2009,9 +2029,14 @@
    "region": "Capitale-Nationale",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://www.hatcherygames.com/fr",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "page",
+    "id": "https://www.hatcherygames.com/fr",
+    "lieu": "Québec, QC"
+   }
   },
   {
    "name": "Nesting Games",
@@ -2218,9 +2243,14 @@
    "region": "Montérégie",
    "type": "html",
    "url": "",
-   "careers": "",
+   "careers": "https://qbitgames.net/careers",
    "enabled": false,
-   "news": false
+   "news": false,
+   "source": {
+    "type": "page",
+    "id": "https://qbitgames.net/careers",
+    "lieu": "Montréal, QC"
+   }
   },
   {
    "name": "Vertex Zero Studio",
@@ -3233,6 +3263,326 @@
    "source": {
     "type": "greenhouse",
     "id": "hbstudios"
+   }
+  },
+  {
+   "name": "Netflix Animation Studios",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://www.netflixanimation.com/",
+   "source": {
+    "type": "netflix",
+    "id": "Vancouver"
+   }
+  },
+  {
+   "name": "Digital Domain",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://digitaldomain.com/",
+   "source": {
+    "type": "digitaldomain",
+    "id": "http://careers.digitaldomain.com/rss.php",
+    "sauf": "pipeline"
+   }
+  },
+  {
+   "name": "Stellar Creative Lab",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://stellarcreativelab.applytojob.com/apply",
+   "source": {
+    "type": "jazzhr",
+    "id": "stellarcreativelab"
+   }
+  },
+  {
+   "name": "Big Bad Boo Studios",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://bigbadboo.com/careers/",
+   "source": {
+    "type": "page",
+    "id": "https://bigbadboo.com/careers/",
+    "lieu": "Vancouver, BC"
+   }
+  },
+  {
+   "name": "Giant Ant",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://www.giantant.ca/careers",
+   "source": {
+    "type": "page",
+    "id": "https://www.giantant.ca/careers",
+    "lieu": "Vancouver, BC"
+   }
+  },
+  {
+   "name": "Distillery VFX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://www.distilleryvfx.com/careers",
+   "source": {
+    "type": "page",
+    "id": "https://www.distilleryvfx.com/careers",
+    "lieu": "Vancouver, BC"
+   }
+  },
+  {
+   "name": "The Coalition",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://www.thecoalitionstudio.com/careers/",
+   "source": {
+    "type": "page",
+    "id": "https://www.thecoalitionstudio.com/careers/",
+    "lieu": "Vancouver, BC"
+   }
+  },
+  {
+   "name": "Activision Vancouver",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://careers.activision.com/",
+   "source": {
+    "type": "phenom",
+    "id": "careers.activision.com/search-results?keywords=animation",
+    "ville": "vancouver"
+   }
+  },
+  {
+   "name": "Roblox Vancouver",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://careers.roblox.com/",
+   "source": {
+    "type": "greenhouse",
+    "id": "roblox",
+    "ville": "vancouver"
+   }
+  },
+  {
+   "name": "IGG Canada",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://igg.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "igg"
+   }
+  },
+  {
+   "name": "Phoenix Labs",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://phxlabs.ca/careers/",
+   "source": {
+    "type": "page",
+    "id": "https://phxlabs.ca/careers/",
+    "lieu": "Canada"
+   }
+  },
+  {
+   "name": "Archiact",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://www.archiact.com/careers",
+   "source": {
+    "type": "page",
+    "id": "https://www.archiact.com/careers",
+    "lieu": "Vancouver, BC"
+   }
+  },
+  {
+   "name": "Hinterland Studio",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://www.hinterland.com/latest/careers",
+   "source": {
+    "type": "page",
+    "id": "https://www.hinterland.com/latest/careers",
+    "lieu": "Vancouver, BC"
+   }
+  },
+  {
+   "name": "Codename Entertainment",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://codenameentertainment.com?page=jobs",
+   "source": {
+    "type": "page",
+    "id": "https://codenameentertainment.com?page=jobs",
+    "lieu": "Victoria, BC"
+   }
+  },
+  {
+   "name": "KANO",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://job-boards.greenhouse.io/kano",
+   "source": {
+    "type": "greenhouse",
+    "id": "kano"
+   }
+  },
+  {
+   "name": "Hyper Hippo",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Colombie-Britannique",
+   "careers": "https://hyperhippoproductions.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "hyperhippoproductions",
+    "lieu": "Kelowna, BC"
+   }
+  },
+  {
+   "name": "Soho VFX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Ontario",
+   "careers": "https://sohovfx.com/join-us/",
+   "source": {
+    "type": "page",
+    "id": "https://sohovfx.com/join-us/",
+    "lieu": "Toronto, ON"
+   }
+  },
+  {
+   "name": "Mavericks VFX",
+   "sectors": [
+    "vfx"
+   ],
+   "region": "Ontario",
+   "careers": "https://careers.smartrecruiters.com/mavericksvfx",
+   "source": {
+    "type": "smartrecruiters",
+    "id": "mavericksvfx"
+   }
+  },
+  {
+   "name": "House of Cool",
+   "sectors": [
+    "animation"
+   ],
+   "region": "Ontario",
+   "careers": "https://houseofcool-career.talent-soft.com/job/list-of-all-jobs.aspx?all=1&mode=list",
+   "source": {
+    "type": "page",
+    "id": "https://houseofcool-career.talent-soft.com/job/list-of-all-jobs.aspx?all=1&mode=list",
+    "lieu": "Toronto, ON"
+   }
+  },
+  {
+   "name": "Gameloft Toronto",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Ontario",
+   "careers": "https://gameloft.teamtailor.com/jobs",
+   "source": {
+    "type": "teamtailor",
+    "id": "gameloft",
+    "ville": "toronto"
+   }
+  },
+  {
+   "name": "Studio MDHR",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Ontario",
+   "careers": "https://studiomdhr.com/careers/",
+   "source": {
+    "type": "page",
+    "id": "https://studiomdhr.com/careers/",
+    "lieu": "Canada"
+   }
+  },
+  {
+   "name": "Capybara Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Ontario",
+   "careers": "https://www.capybaragames.com/careers/",
+   "source": {
+    "type": "page",
+    "id": "https://www.capybaragames.com/careers/",
+    "lieu": "Toronto, ON"
+   }
+  },
+  {
+   "name": "Uken Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Ontario",
+   "careers": "https://uken.bamboohr.com/careers",
+   "source": {
+    "type": "bamboohr",
+    "id": "uken",
+    "lieu": "Toronto, ON"
+   }
+  },
+  {
+   "name": "Inflexion Games",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Prairies",
+   "careers": "https://inflexion.io/careers",
+   "source": {
+    "type": "page",
+    "id": "https://inflexion.io/careers",
+    "lieu": "Edmonton, AB"
+   }
+  },
+  {
+   "name": "HoYoverse Montréal",
+   "sectors": [
+    "jeu"
+   ],
+   "region": "Montréal",
+   "careers": "https://careers.smartrecruiters.com/Hoyoverse",
+   "source": {
+    "type": "smartrecruiters",
+    "id": "Hoyoverse",
+    "ville": "montr"
    }
   }
  ],
